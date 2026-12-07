@@ -1,0 +1,156 @@
+[
+ {
+  "name": "挽昼",
+  "skill": "个人线索选购阶段只会刷新4星及以上品质的线索",
+  "rounds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "effect": "clue_pool_filter",
+  "constraint": "无直接板面约束；自己买到的线索信息量更高",
+  "opponent_threat": "中：每轮私有信息更准",
+  "avatar": "avatars/挽昼.png"
+ },
+ {
+  "name": "蕾米埃尔",
+  "skill": "第4回合开始时，显示全部藏品的品质",
+  "rounds": [
+   4
+  ],
+  "effect": "reveal_quality_all",
+  "constraint": "第4回合起所有块品质已知，只剩藏品身份不确定",
+  "opponent_threat": "高（第4回合后）：最终拍卖时几乎掌握完整品质分布",
+  "avatar": "avatars/蕾米埃尔.png"
+ },
+ {
+  "name": "星见雅",
+  "skill": "第1、2、3回合开始时，依次显示全部C级、B级、A级藏品的轮廓与品质",
+  "rounds": [
+   1,
+   2,
+   3
+  ],
+  "effect": "reveal_by_quality",
+  "constraint": "第N回合后，未揭示区域不含已揭示的品质；第3回合后未揭示的只可能是S或Z",
+  "opponent_threat": "高（第3回合后）：能推出S/Z所占格数",
+  "avatar": "avatars/星见雅.png"
+ },
+ {
+  "name": "薇薇安",
+  "skill": "第2、3回合个人选购结束后，各随机获得一位其他玩家的一条线索结果（仅个人选购或线索拍卖，不含公共线索）",
+  "rounds": [
+   2,
+   3
+  ],
+  "effect": "steal_clue",
+  "constraint": "自己：多得2条他人线索；对手持有时，你的私有线索可能泄露",
+  "opponent_threat": "中：你的线索优势会被抵消",
+  "avatar": "avatars/薇薇安.png"
+ },
+ {
+  "name": "卡芙卡",
+  "skill": "第1回合开始时，获知Z级藏品的数量",
+  "rounds": [
+   1
+  ],
+  "effect": "count_quality",
+  "constraint": "Z件数精确等于N，采样中Z件数不等于N的直接丢弃",
+  "opponent_threat": "高（开局）：她的抢拍或大幅加价通常意味着Z多",
+  "avatar": "avatars/卡芙卡.png"
+ },
+ {
+  "name": "南宫羽",
+  "skill": "第1回合开始时，显示珠宝饰品类与收藏纪念类全部藏品的轮廓",
+  "rounds": [
+   1
+  ],
+  "effect": "reveal_outline_by_type",
+  "constraint": "未揭示区域不含珠宝饰品和收藏纪念；已显示轮廓的块类型限定为这两类",
+  "opponent_threat": "中",
+  "avatar": "avatars/南宫羽.png"
+ },
+ {
+  "name": "佩洛伊斯",
+  "skill": "第1~4回合个人线索选购阶段，本局可累计免费额外选购3条线索；未使用次数可留至后续回合",
+  "rounds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "effect": "extra_clues",
+  "constraint": "自己：多3条免费线索",
+  "opponent_threat": "中：信息量多约3条",
+  "avatar": "avatars/佩洛伊斯.png"
+ },
+ {
+  "name": "艾莲",
+  "skill": "第1回合获知收藏纪念类总数量；第2回合显示该类全部轮廓；第3回合显示该类全部品质与品类；第4回合随机显示该类部分藏品的完整信息",
+  "rounds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "effect": "progressive_type_reveal",
+  "constraint": "收藏纪念件数精确；第2回合后未揭示区域不含收藏纪念",
+  "opponent_threat": "中，收藏纪念里S多时偏高",
+  "avatar": "avatars/艾莲.png"
+ },
+ {
+  "name": "赛维里安",
+  "skill": "每次拍得线索时，额外随机显示2件藏品的完整信息",
+  "rounds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "effect": "reveal_full_on_win",
+  "constraint": "自己：每拍得一条珍贵线索多得2件完整信息",
+  "opponent_threat": "高（拍得线索越多越高）：注意他在珍贵线索拍卖中的出价",
+  "avatar": "avatars/赛维里安.png"
+ },
+ {
+  "name": "叶瞬光",
+  "skill": "第1、2、3回合开始时，各随机选择1种品类，显示该品类全部藏品的轮廓与品质，并告知所选品类；三次不重复",
+  "rounds": [
+   1,
+   2,
+   3
+  ],
+  "effect": "reveal_by_type",
+  "constraint": "已显示块的类型确定；未揭示区域不含已选品类",
+  "opponent_threat": "中",
+  "avatar": "avatars/叶瞬光.png"
+ },
+ {
+  "name": "菲欧妮",
+  "skill": "第1回合个人选购阶段可额外购买1条线索（仍需付费）；第2~4回合成功发起抢拍时，额外获得2条随机线索",
+  "rounds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "effect": "extra_buy_and_earlybid_bonus",
+  "constraint": "自己：抢拍收益更高",
+  "opponent_threat": "中：她更可能抢拍，抢拍不一定代表盲盒值钱",
+  "avatar": "avatars/菲欧妮.png"
+ },
+ {
+  "name": "妮可",
+  "skill": "第1、2回合各随机选择1种品类，显示该品类全部藏品的品质与品类信息；第4回合显示所有品质已知藏品的轮廓",
+  "rounds": [
+   1,
+   2,
+   4
+  ],
+  "effect": "reveal_quality_by_type",
+  "constraint": "所选品类件数与品质已知；第4回合补齐轮廓",
+  "opponent_threat": "中",
+  "avatar": "avatars/妮可.png"
+ }
+]

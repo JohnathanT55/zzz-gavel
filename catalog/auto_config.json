@@ -1,0 +1,61 @@
+{
+ "mode": "off",
+ "allow": {
+  "buy_clue": true,
+  "bid_clue": true,
+  "final_bid": true,
+  "preempt": false,
+  "loop": true,
+  "continue": true,
+  "peek": true,
+  "takeover": true
+ },
+ "stop_hotkey": "F8",
+ "clue_budget": {
+  "大众": 10000,
+  "新贵": 80000,
+  "富豪": 120000
+ },
+ "click_hold_ms": 70,
+ "between_clicks_ms": 260,
+ "decider": "rule",
+ "agent_timeout": 20,
+ "llm": {
+  "enabled": false,
+  "model": "",
+  "provider": "",
+  "effort": "low",
+  "timeout": 12,
+  "points": {
+   "clue": true,
+   "preempt": true,
+   "final": false
+  },
+  "wait_llm_in_auto": true,
+  "base_url": ""
+ },
+ "loop": {
+  "session": "新贵",
+  "max_games": 10,
+  "rematch_after": 180,
+  "learn": true,
+  "other_timeout": 25,
+  "other_timeout_ingame": 90,
+  "settle_timeout": 75,
+  "role": "不换"
+ },
+ "targets": {
+  "clues_final": [
+   635,
+   677
+  ]
+ },
+ "input_backend": "mouse",
+ "pad": {
+  "fallback_mouse": true,
+  "guessed": "mouse",
+  "hold_ms": 100,
+  "gap_ms": 350
+ },
+ "save_frames": true
+}

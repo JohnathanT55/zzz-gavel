@@ -1,0 +1,440 @@
+﻿item_id,name,name_en,quality,rarity,type,type_en,size_raw,h,w,cells,value,value_per_cell,weight_public,weight_rising,weight_rich,can_bring_out,image,linked_item_id,variant,description
+4150001,适性符,Aptitude Talisman,S,4,收藏纪念,Collectibles & Commemorative,2×1,2,1,2,90000,45000,,,,,images/SuibianProspectingProduct02Big.png,,,随便观制造、售卖的探索空洞特制仪器。
+4150002,清神益气囊,Spirit-Cleansing Pouch,S,4,收藏纪念,Collectibles & Commemorative,1×1,1,1,1,120000,120000,,,,,images/SuibianRemedyProduct06Big.png,,,随便观制造、售卖的特制本草方剂。
+4150003,以太罗盘,Ether Compass,S,4,收藏纪念,Collectibles & Commemorative,2×2,2,2,4,750000,187500,,,,,images/SuibianProspectingProduct06Big.png,,,随便观制造、售卖的探索空洞特制仪器。
+4150004,璃光甑,Luminous Steamer,S,4,收藏纪念,Collectibles & Commemorative,3×3,3,3,9,420000,46667,,,,,images/SuibianTastesProduct01Big.png,,,随便观制造、售卖的炊具。
+4150005,辟秽散,Evil-Dispelling Powder,S,4,收藏纪念,Collectibles & Commemorative,1×1,1,1,1,60000,60000,,,,,images/SuibianRemedyProduct01Big.png,,,随便观制造、售卖的特制本草方剂。
+4150006,调息蒲榻,Meditation Cushion,S,4,收藏纪念,Collectibles & Commemorative,3×4,3,4,12,480000,40000,,,,,images/SuibianWayseekProduct01Big.png,,,随便观制造、售卖的修行辅助用品。
+4150007,滤净瓶,Purifying Flask,S,4,收藏纪念,Collectibles & Commemorative,2×1,2,1,2,180000,90000,,,,,images/SuibianProspectingProduct03Big.png,,,随便观制造、售卖的探索空洞特制仪器。
+4150008,雪芽钵,Snowbud Bowl,S,4,收藏纪念,Collectibles & Commemorative,2×2,2,2,4,220000,55000,,,,,images/SuibianTastesProduct02Big.png,,,随便观制造、售卖的茶具。
+4150009,百露雾剂,All Dew Elixir Spray,S,4,收藏纪念,Collectibles & Commemorative,2×1,2,1,2,300000,150000,,,,,images/SuibianRemedyProduct02Big.png,,,随便观制造、售卖的特制本草方剂。
+4150010,动爻缓释贴,Dongyao Pain Relief Patch,S,4,收藏纪念,Collectibles & Commemorative,1×2,1,2,2,80000,40000,,,,,images/SuibianRemedyProduct03Big.png,,,随便观制造、售卖的特制本草方剂。
+4150011,心斋镇纸,Xinzhai Paperweight,S,4,收藏纪念,Collectibles & Commemorative,1×2,1,2,2,680000,340000,,,,,images/SuibianWayseekProduct02Big.png,,,随便观制造、售卖的修行辅助用品。
+4150012,归藏靴,Guicang Boots,S,4,日用服饰,Clothing & Daily Goods,3×3,3,3,9,550000,61111,,,,,images/SuibianAttireProduct01Big.png,,,随便观制造、售卖的衣物。
+4150013,洞明镜,Insight Mirror,S,4,收藏纪念,Collectibles & Commemorative,2×2,2,2,4,1100000,275000,,,,,images/SuibianProspectingProduct04Big.png,,,随便观制造、售卖的探索空洞特制仪器。
+4150014,天青杵,Tianqing Pestle,S,4,收藏纪念,Collectibles & Commemorative,2×1,2,1,2,360000,180000,,,,,images/SuibianTastesProduct03Big.png,,,随便观制造、售卖的药具。
+4150015,谐振锚,Resonance Anchor,S,4,收藏纪念,Collectibles & Commemorative,4×3,4,3,12,1600000,133333,,,,,images/SuibianProspectingProduct05Big.png,,,随便观制造、售卖的探索空洞特制仪器。
+4150016,金粟渡,Jinsu Water Lantern,S,4,收藏纪念,Collectibles & Commemorative,2×2,2,2,4,850000,212500,,,,,images/SuibianFestivalProduct01Big.png,,,随便观制造、售卖的节庆用品。
+4150017,存思清铃,Clarity Bell,S,4,收藏纪念,Collectibles & Commemorative,1×1,1,1,1,720000,720000,,,,,images/SuibianWayseekProduct03Big.png,,,随便观制造、售卖的修行辅助用品。
+4150018,太素袍,Plain Robe,S,4,收藏纪念,Collectibles & Commemorative,4×3,4,3,12,1200000,100000,,,,,images/SuibianAttireProduct02Big.png,,,随便观制造、售卖的衣物。
+4150019,辰砂碾,Cinnabar Mill,S,4,收藏纪念,Collectibles & Commemorative,2×3,2,3,6,620000,103333,,,,,images/SuibianTastesProduct04Big.png,,,随便观制造、售卖的药具。
+4150020,相位桩,Phase Anchor,S,4,收藏纪念,Collectibles & Commemorative,3×2,3,2,6,1400000,233333,,,,,images/SuibianProspectingProduct07Big.png,,,随便观制造、售卖的探索空洞特制仪器。
+4150021,松烟釜,Pine Soot Pot,S,4,收藏纪念,Collectibles & Commemorative,3×3,3,3,9,900000,100000,,,,,images/SuibianTastesProduct05Big.png,,,随便观制造、售卖的炊具。
+4150022,守一玄佩,Inkstone Pendant,S,4,收藏纪念,Collectibles & Commemorative,1×1,1,1,1,1500000,1500000,,,,,images/SuibianWayseekProduct04Big.png,,,随便观制造、售卖的修行辅助用品。
+4150023,静笃护腕,Focused Bracers,S,4,收藏纪念,Collectibles & Commemorative,1×2,1,2,2,450000,225000,,,,,images/SuibianAttireProduct03Big.png,,,随便观制造、售卖的衣物。
+4150024,云魄琴炉,Cloudsong Incense Furnace,S,4,收藏纪念,Collectibles & Commemorative,3×3,3,3,9,1800000,200000,,,,,images/SuibianWayseekProduct05Big.png,,,随便观制造、售卖的修行辅助用品。
+4150025,云门叠,Cloudgate Chime,S,4,收藏纪念,Collectibles & Commemorative,3×4,3,4,12,1050000,87500,,,,,images/SuibianFestivalProduct02Big.png,,,随便观制造、售卖的节庆用品。
+4150026,醒心促愈素,Revitalizing Elixir,S,4,收藏纪念,Collectibles & Commemorative,1×1,1,1,1,400000,400000,,,,,images/SuibianRemedyProduct04Big.png,,,随便观制造、售卖的特制本草方剂。
+4150027,镇厄面,Misfortune-Warding Mask,S,4,收藏纪念,Collectibles & Commemorative,2×2,2,2,4,980000,245000,,,,,images/SuibianFestivalProduct03Big.png,,,随便观制造、售卖的节庆用品。
+4150028,异构抗凝膏,Heterogeneous Anti-coagulant Gel,S,4,收藏纪念,Collectibles & Commemorative,2×1,2,1,2,240000,120000,,,,,images/SuibianRemedyProduct05Big.png,,,随便观制造、售卖的特制本草方剂。
+4151001,藤纸,Vine Paper,A,3,工业物资,Industrial Supplies,1×2,1,2,2,18000,9000,,,,,images/SuibianProspectingMaterial02Big.png,,,制造「适性符」所需要的原材料。
+4151003,钴磁,Cobalt Magnet,A,3,工业物资,Industrial Supplies,2×2,2,2,4,180000,45000,,,,,images/SuibianProspectingMaterial01Big.png,,,制造「以太罗盘」所需要的原材料。
+4151005,稀土,Rare Earth,A,3,工业物资,Industrial Supplies,1×1,1,1,1,75000,75000,,,,,images/SuibianTastesMaterial01Big.png,,,制造「璃光甑」所需要的原材料。
+4151006,[凡品]生铁,[Common] Raw Iron,A,3,工业物资,Industrial Supplies,2×2,2,2,4,28000,7000,,,,,images/SuibianTastesMaterial06Big.png,,,制造炊具、茶具、药具所需要的通用原材料。
+4151007,珍珠粉,Pearl Powder,A,3,工业物资,Industrial Supplies,1×1,1,1,1,100000,100000,,,,,images/SuibianRemedyMaterial01Big.png,,,制造「辟秽散」所需要的原材料。
+4151008,[凡品]温和以太结晶,[Common] Mild Ether Crystal,A,3,工业物资,Industrial Supplies,1×2,1,2,2,80000,40000,,,,,images/SuibianRemedyMaterial06Big.png,,,制造本草方剂所需要的通用原材料。
+4151009,蒲草,Bullrush,A,3,工业物资,Industrial Supplies,3×3,3,3,9,24000,2667,,,,,images/SuibianWayseekMaterial01Big.png,,,制造「调息蒲榻」所需要的原材料。
+4151010,[凡品]粗麻,[Common] Burlap,A,3,工业物资,Industrial Supplies,2×2,2,2,4,22000,5500,,,,,images/SuibianWayseekMaterial06Big.png,,,制造修行辅助用品所需要的通用原材料。
+4151012,[珍品]辉瓷粗矿,[Rare] Porcelume Ore,A,3,工业物资,Industrial Supplies,2×1,2,1,2,420000,210000,,,,,images/SuibianProspectingMaterial07Big.png,,,制造探索空洞特制器具所需要的通用原材料。
+4151013,玄武岩,Basalt,A,3,工业物资,Industrial Supplies,3×3,3,3,9,48000,5333,,,,,images/SuibianTastesMaterial02Big.png,,,制造「雪芽钵」所需要的原材料。
+4151015,乙醇,Ethanol,A,3,工业物资,Industrial Supplies,2×1,2,1,2,40000,20000,,,,,images/SuibianRemedyMaterial02Big.png,,,制造「百露雾剂」所需要的原材料。
+4151017,桐油,Tung Oil,A,3,工业物资,Industrial Supplies,2×2,2,2,4,60000,15000,,,,,images/SuibianRemedyMaterial03Big.png,,,制造「动爻缓释贴」所需要的天然材料。
+4151019,白玉,White Jade,A,3,工业物资,Industrial Supplies,2×2,2,2,4,260000,65000,,,,,images/SuibianWayseekMaterial02Big.png,,,制造「心斋镇纸」所需要的原材料。
+4151021,皮革,Leather,A,3,工业物资,Industrial Supplies,2×3,2,3,6,85000,14167,,,,,images/SuibianAttireMaterial01Big.png,,,制造「归藏靴」所需要的原材料。
+4151022,[凡品]丝帛,[Common] Silk,A,3,工业物资,Industrial Supplies,1×2,1,2,2,140000,70000,,,,,images/SuibianAttireMaterial04Big.png,,,制造衣物所需要的通用原材料。
+4151023,水晶,Crystal,A,3,工业物资,Industrial Supplies,2×1,2,1,2,220000,110000,,,,,images/SuibianProspectingMaterial04Big.png,,,制造「洞明镜」所需要的原材料。
+4151025,枣木,Jujube Wood,A,3,工业物资,Industrial Supplies,3×2,3,2,6,55000,9167,,,,,images/SuibianTastesMaterial03Big.png,,,制造「天青杵」所需要的原材料。
+4151027,生漆,Raw Lacquer,A,3,工业物资,Industrial Supplies,2×1,2,1,2,120000,60000,,,,,images/SuibianProspectingMaterial05Big.png,,,制造「谐振锚」所需要的原材料。
+4151029,莲台,Lotus Platform,A,3,收藏纪念,Collectibles & Commemorative,2×2,2,2,4,450000,112500,,,,,images/SuibianFestivalMaterial01Big.png,,,制造「金粟渡」所需要的原材料。
+4151030,[凡品]媒染剂,[Common] Mordant,A,3,工业物资,Industrial Supplies,1×1,1,1,1,36000,36000,,,,,images/SuibianFestivalMaterial04Big.png,,,制造节庆用品所需要的通用原材料。
+4151031,青铜,Bronze,A,3,工业物资,Industrial Supplies,2×1,2,1,2,180000,90000,,,,,images/SuibianWayseekMaterial03Big.png,,,制造「存思清铃」所需要的原材料。
+4151035,煤精,Graphite,A,3,工业物资,Industrial Supplies,2×2,2,2,4,110000,27500,,,,,images/SuibianTastesMaterial04Big.png,,,制造「辰砂碾」所需要的原材料。
+4151039,紫金土,Violet Gold Soil,A,3,工业物资,Industrial Supplies,1×1,1,1,1,320000,320000,,,,,images/SuibianTastesMaterial05Big.png,,,制造「松烟釜」所需要的原材料。
+4151040,[珍品]铸铁,[Rare] Cast Iron,A,3,工业物资,Industrial Supplies,1×2,1,2,2,240000,120000,,,,,images/SuibianTastesMaterial07Big.png,,,制造炊具、茶具、药具所需要的通用原材料。
+4151041,墨石,Inkstone,A,3,工业物资,Industrial Supplies,2×1,2,1,2,70000,35000,,,,,images/SuibianWayseekMaterial04Big.png,,,制造「守一玄佩」所需要的原材料。
+4151042,[良品]精线,[Fine] Fine Thread,A,3,工业物资,Industrial Supplies,2×1,2,1,2,130000,65000,,,,,images/SuibianWayseekMaterial07Big.png,,,制造修行辅助用品所需要的通用原材料。
+4151045,沉香,Agarwood,A,3,工业物资,Industrial Supplies,1×2,1,2,2,380000,190000,,,,,images/SuibianWayseekMaterial05Big.png,,,制造「云魄琴炉」所需要的原材料。
+4151047,晶粒,Crystal Grain,A,3,工业物资,Industrial Supplies,2×2,2,2,4,300000,75000,,,,,images/SuibianFestivalMaterial02Big.png,,,制造「云门叠」所需要的原材料。
+4151050,[良品]菁纯以太结晶,[Fine] Pure Ether Crystal,A,3,工业物资,Industrial Supplies,1×2,1,2,2,480000,240000,,,,,images/SuibianRemedyMaterial07Big.png,,,制造本草方剂所需要的通用原材料。
+4151053,煅石膏,Calcined Gypsum,A,3,工业物资,Industrial Supplies,1×1,1,1,1,45000,45000,,,,,images/SuibianRemedyMaterial05Big.png,,,制造「异构抗凝膏」所需要的原材料。
+4200001,游乐币,Arcade Tokens,A,3,收藏纪念,Collectibles & Commemorative,2×1,2,1,2,36000,18000,,,,,images/BangkovCoinSpecialBig.png,,,"具备回收和流通价值，是启动游乐设施的必要物品。
+散落在游乐岛各处，本身数量不多，较难发现。"
+4200101,黄金花椰菜,Golden Cauliflower,S,4,收藏纪念,Collectibles & Commemorative,2×2,2,2,4,145000,36250,,,,,images/BangkovGoldenBangboo_1Big.png,,,"可以通过出售兑换为玛瑟尔币。
+在游乐岛中仔细翻找以后发现的稀有纪念品，能轻易找到许多买家。"
+4200102,黄金蘑菇,Golden Mushroom,S,4,收藏纪念,Collectibles & Commemorative,2×1,2,1,2,145000,72500,,,,,images/BangkovGoldenBangboo_2Big.png,,,"可以通过出售兑换为玛瑟尔币。
+藏在游乐岛深处的超稀有纪念品，据说有人在收集它。"
+4200201,最终谢幕剧本,Final Curtain Call Script,S,4,音像文件,Audio-Visual Files,1×2,1,2,2,95000,47500,,,,,images/BangkovMaterialShopItem_1Big.png,,,"可以通过出售兑换为玛瑟尔币。
+“当观众不再相信童话，城堡必须先落幕。”游乐岛被空洞吞噬后，在邦布间热销的一本剧集。"
+4200202,乐园开业留影,Grand Opening Photo,S,4,收藏纪念,Collectibles & Commemorative,1×2,1,2,2,95000,47500,,,,,images/BangkovMaterialAreaS_1Big.png,,,"可以通过出售兑换为玛瑟尔币。
+在入口和剧院区域可获得；记录乐园开业初期的照片。"
+4200204,城堡幻想之心,Heart of Castle Fantasy,S,4,收藏纪念,Collectibles & Commemorative,1×2,1,2,2,95000,47500,,,,,images/BangkovMaterialAreaS_3Big.png,,,"可以通过出售兑换为玛瑟尔币。
+在城堡区域可获得；发光的装置核心。"
+4200301,泡沫王冠,Bubble Crown,A,3,日用服饰,Clothing & Daily Goods,2×3,2,3,6,20500,3417,,,,,images/BangkovMaterialAreaCastleA_1Big.png,,,"游客拍照道具，内侧写着""不可带离城堡""。"
+4200302,导游广播稿,Tour Guide Broadcast Script,A,3,音像文件,Audio-Visual Files,1×2,1,2,2,28000,14000,,,,,images/BangkovMaterialGeneralA_2Big.png,,,"可以通过出售兑换为玛瑟尔币。
+多条“请保持愉快体验”的不同版本。"
+4200303,运营异常汇总,Operations Issue Summary,B,2,音像文件,Audio-Visual Files,2×2,2,2,4,1550,388,,,,,images/BangkovMaterialGeneralB_1Big.png,,,"可以通过出售兑换为玛瑟尔币。
+记录游乐岛各区域异常事件的文档。"
+4200402,异常能量结晶,Anomalous Energy Crystal,A,3,工业物资,Industrial Supplies,2×2,2,2,4,27000,6750,,,,,images/BangkovMaterialDropA_1Big.png,,,"可以通过出售兑换为玛瑟尔币。
+维持强敌行动的能量核心。"
+4200403,行为逻辑模块,Behavior Logic Module,B,2,工业物资,Industrial Supplies,2×2,2,2,4,1800,450,,,,,images/BangkovMaterialDropB_1Big.png,,,"可以通过出售兑换为玛瑟尔币。
+取自无人机和炮台的机械装置。"
+4200404,异常能量碎片,Anomalous Energy Shard,C,1,工业物资,Industrial Supplies,1×2,1,2,2,400,200,,,,,images/BangkovMaterialDropC_2Big.png,,,"可以通过出售兑换为玛瑟尔币。
+维持敌人行动的能量碎片。"
+4200405,气球残绳,Broken Balloon String,C,1,日用服饰,Clothing & Daily Goods,3×3,3,3,9,300,33,,,,,images/BangkovMaterialDropC_1Big.png,,,"可以通过出售兑换为玛瑟尔币。
+彩色气球留下的断绳。"
+4200501,失物招领节选,Lost and Found Excerpt,A,3,音像文件,Audio-Visual Files,1×1,1,1,1,28000,28000,,,,,images/BangkovMaterialAreaEntryA_GuideBig.png,,,"入口区域探索可获得，用于激活天赋。
+记录大量“无人认领”物品的档案，时间集中在同一天。"
+4200502,迎宾广播稿,Welcome Announcement Script,B,2,音像文件,Audio-Visual Files,2×1,2,1,2,1550,775,,,,,images/BangkovMaterialAreaEntryB_1Big.png,,,"入口区域探索可获得，用于激活天赋。
+工作人员的欢迎词，因不明原因而废弃。"
+4200503,游客导览折页,Visitor Guide Pamphlet,C,1,音像文件,Audio-Visual Files,2×3,2,3,6,500,83,,,,,images/BangkovMaterialAreaEntryC_1Big.png,,,标注所有游乐设施的折页。在入口区域探索可获得。可出售换取玛瑟尔币。
+4200602,救生员口哨,Lifeguard Whistle,B,2,日用服饰,Clothing & Daily Goods,2×2,2,2,4,1650,412,,,,,images/BangkovMaterialAreaBeachB_1Big.png,,,"海岛区域探索可获得，用于激活天赋。
+吹响时音色明显不对劲。"
+4200701,星球计划母带,Planet Plan Tape,A,3,音像文件,Audio-Visual Files,1×2,1,2,2,22500,11250,,,,,images/BangkovMaterialAreaTheaterA_GuideBig.png,,,"可以通过出售兑换为玛瑟尔币。
+实际内容与对外宣传完全不同的影像。"
+4200702,3D眼镜,3D Glasses,B,2,日用服饰,Clothing & Daily Goods,2×2,2,2,4,1950,488,,,,,images/BangkovMaterialAreaTheaterB_1Big.png,,,"可以通过出售兑换为玛瑟尔币。
+深色镜片旁装饰着鲜艳星星的眼镜。"
+4200703,删减版影片,Censored Cut,C,1,音像文件,Audio-Visual Files,2×3,2,3,6,500,83,,,,,images/BangkovMaterialAreaTheaterC_1Big.png,,,被人为移除部分片段的影片。在剧院区域探索可获得。可用于激活天赋。
+4200802,试运行记录表,Trial Run Log,B,2,音像文件,Audio-Visual Files,2×1,2,1,2,2050,1025,,,,,images/BangkovMaterialAreaRollerCoasterB_1Big.png,,,"过山车区域探索可获得，用于激活天赋。
+某几次测试被整页涂黑的记录表。"
+4200901,摄像头存储卡,Camera Memory Card,A,3,音像文件,Audio-Visual Files,1×1,1,1,1,22500,22500,,,,,images/BangkovMaterialAreaFerris_GuideBig.png,,,"可以通过出售兑换为玛瑟尔币。
+部分画面被加密的存储卡。在摩天轮区域探索可获得。可用于激活天赋。"
+4200903,乘坐须知牌,Ride Rules Sign,B,2,音像文件,Audio-Visual Files,2×2,2,2,4,2050,512,,,,,images/BangkovMaterialAreaFerrisB_1Big.png,,,"可以通过出售兑换为玛瑟尔币。
+背面写着紧急处理流程的须知牌。"
+4201001,旧式对讲机,Old Walkie-Talkie,A,3,音像文件,Audio-Visual Files,1×2,1,2,2,34000,17000,,,,,images/BangkovMaterialAreaCastle_GuideBig.png,,,"城堡区域探索可获得，用于激活天赋。
+频道被强制锁定的对讲机。"
+4222001,黄金高能护甲,Golden High-Energy Armor,S,4,日用服饰,Clothing & Daily Goods,2×2,2,2,4,125000,31250,,,,,images/Skin_YuzuhaTanukiinBroadDaylight.png,,,"进入装备槽的防具会在对局结束时扣除耐蚀度，归零后失去所有加成。
+由邦布维护专家霍洛维尔大师亲手制作的护甲。"
+4222003,普通护甲A,Standard Armor A,A,3,日用服饰,Clothing & Daily Goods,3×3,3,3,9,25000,2778,,,,,images/BangkovArmorBalnk_1Big.png,,,"进入装备槽的防具会在对局结束时扣除耐蚀度，归零后失去所有加成。
+玛瑟尔游乐岛的正式员工服装，具有抗侵蚀能力。"
+4222004,游客护甲A,Visitor Armor A,A,3,日用服饰,Clothing & Daily Goods,2×3,2,3,6,33500,5583,,,,,images/BangkovArmorBalnk_2Big.png,,,"进入装备槽的防具会在对局结束时扣除耐蚀度，归零后失去所有加成。
+玛瑟尔游乐岛的纪念邦布护甲，具有抗侵蚀能力。"
+4222009,庇护防弹衣,Protective Ballistic Vest,S,4,日用服饰,Clothing & Daily Goods,2×2,2,2,4,125000,31250,,,,,images/Skin_SunnaAfternoonTeaBreak.png,,,"进入装备槽的防具会在对局结束时扣除耐蚀度，归零后失去所有加成。
+被以太护盾所加持，能防御一次致死伤害的防弹衣。"
+4222010,共振防弹衣,Resonance Ballistic Vest,A,3,日用服饰,Clothing & Daily Goods,2×2,2,2,4,29000,7250,,,,,images/Skin_YeShunguangTouchofDawnlight.png,,,"进入装备槽的防具会在对局结束时扣除耐蚀度，归零后失去所有加成。
+能反弹伤害的邦布专用防弹衣。"
+4222011,钢盾防弹衣,Steel-Shield Ballistic Vest,B,2,日用服饰,Clothing & Daily Goods,3×3,3,3,9,1350,150,,,,,images/Skin_YiXuanTrailsofInk.png,,,"进入装备槽的防具会在对局结束时扣除耐蚀度，归零后失去所有加成。
+在表面加装了钢铁护盾的邦布专用防弹衣。"
+4223021,纯色破旧背包,Worn Solid-Color Backpack,S,4,日用服饰,Clothing & Daily Goods,3×3,3,3,9,120000,13333,,,,,images/VideotapeBox01.png,,,邦布专用多功能背包，材质为布料和皮革。
+4223023,杂色破旧背包,Worn Motley Backpack,A,3,日用服饰,Clothing & Daily Goods,3×3,3,3,9,29000,3222,,,,,images/VideotapeBox02.png,,,邦布专用多功能背包，材质为布料和皮革。
+4223024,果蔬游乐背包,Fruit & Veggie Fun Backpack,B,2,日用服饰,Clothing & Daily Goods,3×3,3,3,9,2250,250,,,,,images/VideotapeBox04.png,,,邦布乐园纪念品店售卖的背包，风格童真可爱。
+4223025,多功能背包,Multifunctional Backpack,C,1,日用服饰,Clothing & Daily Goods,3×3,3,3,9,400,44,,,,,images/VideotapeBox03.png,,,邦布专用多功能背包，材质为布料和皮革。
+4300101,基础支撑件,Base Support,C,1,工业物资,Industrial Supplies,2×3,2,3,6,500,83,,,,,images/Zenkov_Material_001.png,4300101,,用于中枢和舱室升级、方案研发和队伍装备制造。
+4300111,标准支撑件,Standard Support,B,2,工业物资,Industrial Supplies,2×1,2,1,2,1550,775,,,,,images/Zenkov_Material_002.png,4300111,,用于中枢和舱室升级和队伍装备制造。
+4300112,标准连接件,Standard Connector,B,2,工业物资,Industrial Supplies,1×1,1,1,1,1550,1550,,,,,images/Zenkov_Material_003.png,4300112,,用于中枢和舱室升级、方案研发和队伍装备制造。
+4300121,特化支撑件,Specialized Support Component,A,3,工业物资,Industrial Supplies,2×1,2,1,2,20000,10000,,,,,images/Zenkov_Material_004.png,4300121,,用于方案研发和队伍装备制造。
+4300122,特化连接件,Specialized Connector,A,3,工业物资,Industrial Supplies,2×1,2,1,2,20000,10000,,,,,images/Zenkov_Material_005.png,4300122,,用于中枢和舱室升级、方案研发和队伍装备制造。
+4300201,基础药粉,Basic Drug Powder,C,1,工业物资,Industrial Supplies,1×1,1,1,1,500,500,,,,,images/Zenkov_Material_018.png,4300201,,用于中枢和舱室升级、方案研发和药品制造。
+4300211,未知药粉,Unknown Drug Powder,B,2,工业物资,Industrial Supplies,1×1,1,1,1,1550,1550,,,,,images/Zenkov_Material_019.png,4300211,,用于方案研发和药品制造。
+4300212,祛蚀小宝,Corruption Remover Jr.,B,2,工业物资,Industrial Supplies,3×2,3,2,6,1550,258,,,,,images/Zenkov_Material_020.png,4300212,,用于中枢和舱室升级、方案研发和药品制造。
+4300221,辉岭石晶,Lumite Crystal,A,3,工业物资,Industrial Supplies,2×2,2,2,4,20000,5000,,,,,images/Zenkov_Material_021.png,4300221,,用于方案研发和药品制造。
+4300222,诡异药粉,Strange Medicinal Powder,A,3,工业物资,Industrial Supplies,1×1,1,1,1,20000,20000,,,,,images/Zenkov_Material_022.png,4300222,,用于方案研发和药品制造。
+4300223,弱酸液滴,Weak Acid Solution,A,3,工业物资,Industrial Supplies,1×2,1,2,2,20000,10000,,,,,images/Zenkov_Material_023.png,4300223,,用于中枢和舱室升级、方案研发和药品制造。
+4300301,基础线卷,Basic Wire Spool,C,1,工业物资,Industrial Supplies,1×2,1,2,2,500,250,,,,,images/Zenkov_Material_008.png,4300301,,用于中枢和舱室升级、方案研发和队伍装备制造。
+4300311,标准线卷,Standard Wire Spool,B,2,工业物资,Industrial Supplies,1×2,1,2,2,1550,775,,,,,images/Zenkov_Material_009.png,4300311,,用于方案研发和队伍装备制造。
+4300312,标准线缆,Standard Cable,B,2,工业物资,Industrial Supplies,2×2,2,2,4,1550,388,,,,,images/Zenkov_Material_010.png,4300312,,用于中枢和舱室升级、方案研发和队伍装备制造。
+4300321,特化线卷,Specialized Wire Spool,A,3,工业物资,Industrial Supplies,1×2,1,2,2,20000,10000,,,,,images/Zenkov_Material_011.png,4300321,,用于方案研发和队伍装备制造。
+4300322,复合线卷,Composite Wire Spool,A,3,工业物资,Industrial Supplies,2×1,2,1,2,20000,10000,,,,,images/Zenkov_Material_012.png,4300322,,用于队伍装备制造。
+4300323,特化线缆,Specialized Cable,A,3,工业物资,Industrial Supplies,2×2,2,2,4,20000,5000,,,,,images/Zenkov_Material_013.png,4300323,,用于中枢和舱室升级、方案研发和队伍装备制造。
+4300401,稳态炸药,Stable Explosive,B,2,工业物资,Industrial Supplies,3×2,3,2,6,3000,500,,,,,images/Zenkov_Material_028.png,4300401,,用于中枢和舱室升级和队伍装备制造。
+4300402,粗制纤维,Crude Fiber,B,2,工业物资,Industrial Supplies,2×2,2,2,4,2500,625,,,,,images/Zenkov_Material_031.png,4300402,,用于中枢和舱室升级。
+4300403,传感器元件,Sensor Component,B,2,工业物资,Industrial Supplies,1×2,1,2,2,5000,2500,,,,,images/Zenkov_Material_034.png,4300403,,用于中枢和舱室升级。
+4300404,滚珠轴承,Ball Bearing,B,2,工业物资,Industrial Supplies,3×2,3,2,6,3500,583,,,,,images/Zenkov_Material_037.png,4300404,,可在仓储售卖换取货币。
+4300405,低频发射器,Low-Frequency Transmitter,B,2,工业物资,Industrial Supplies,2×2,2,2,4,8000,2000,,,,,images/Zenkov_Material_040.png,4300405,,可在仓储售卖换取货币。
+4300406,单面电路板,Single-Sided Circuit Board,B,2,工业物资,Industrial Supplies,2×2,2,2,4,12000,3000,,,,,images/Zenkov_Material_043.png,4300406,,可在仓储售卖换取货币。
+4300421,高能炸药,High-Energy Explosive,A,3,工业物资,Industrial Supplies,2×1,2,1,2,65000,32500,,,,,images/Zenkov_Material_029.png,4300421,,用于中枢和舱室升级、方案研发和队伍装备制造。
+4300422,高碳纤维,High-Carbon Fiber,A,3,工业物资,Industrial Supplies,1×2,1,2,2,32000,16000,,,,,images/Zenkov_Material_032.png,4300422,,用于方案研发和队伍装备制造。
+4300423,传感器组件,Sensor Assembly,A,3,工业物资,Industrial Supplies,1×2,1,2,2,82000,41000,,,,,images/Zenkov_Material_035.png,4300423,,用于方案研发和队伍装备制造。
+4300424,高速轴承,High-Speed Bearing,A,3,工业物资,Industrial Supplies,2×2,2,2,4,52000,13000,,,,,images/Zenkov_Material_038.png,4300424,,用于中枢和舱室升级、方案研发和队伍装备制造。
+4300425,高频发射器,High-Frequency Transmitter,A,3,工业物资,Industrial Supplies,1×2,1,2,2,115000,57500,,,,,images/Zenkov_Material_041.png,4300425,,用于中枢和舱室升级、方案研发和队伍装备制造。
+4300426,多层电路板,Multilayer Circuit Board,A,3,工业物资,Industrial Supplies,2×2,2,2,4,158000,39500,,,,,images/Zenkov_Material_044.png,4300426,,用于中枢和舱室升级和队伍装备制造。
+4300451,烈性炸药,Volatile Explosive,S,4,工业物资,Industrial Supplies,3×2,3,2,6,94000,15667,,,,,images/Zenkov_Material_030.png,4300451,,用于方案研发和队伍装备制造。
+4300452,纳米纤维,Nanofiber,S,4,工业物资,Industrial Supplies,3×2,3,2,6,50000,8333,,,,,images/Zenkov_Material_033.png,4300452,,用于中枢和舱室升级、方案研发和队伍装备制造。
+4300453,传感器套件,Sensor Suite,S,4,工业物资,Industrial Supplies,1×2,1,2,2,182000,91000,,,,,images/Zenkov_Material_036.png,4300453,,用于中枢和舱室升级、方案研发和队伍装备制造。
+4300454,流体轴承,Fluid Bearing,S,4,工业物资,Industrial Supplies,1×2,1,2,2,80000,40000,,,,,images/Zenkov_Material_039.png,4300454,,用于中枢和舱室升级、方案研发和队伍装备制造。
+4300455,微波发射器,Microwave Transmitter,S,4,工业物资,Industrial Supplies,1×2,1,2,2,274000,137000,,,,,images/Zenkov_Material_042.png,4300455,,用于方案研发和队伍装备制造。
+4300456,高密电路板,High-Density Circuit Board,S,4,工业物资,Industrial Supplies,1×2,1,2,2,500000,250000,,,,,images/Zenkov_Material_045.png,4300456,,用于中枢和舱室升级、方案研发和队伍装备制造。
+4301301,惰性结晶,Inert Crystal,C,1,工业物资,Industrial Supplies,1×1,1,1,1,1150,1150,,,,,images/Zenkov_Material_Monster_1.png,4301301,,用于方案研发和武备制造。
+4301302,单体燃料,Single-Component Fuel,C,1,工业物资,Industrial Supplies,1×2,1,2,2,3500,1750,,,,,images/Zenkov_Material_Monster_4.png,4301302,,用于方案研发、武备制造和骸影制造。
+4301303,电池单元,Battery Cell,C,1,工业物资,Industrial Supplies,2×3,2,3,6,2500,417,,,,,images/Zenkov_Material_Monster_7.png,4301303,,用于方案研发、武备制造和骸影制造。
+4301311,稳定结晶,Stable Crystal,B,2,工业物资,Industrial Supplies,1×1,1,1,1,3000,3000,,,,,images/Zenkov_Material_Monster_2.png,4301311,,用于方案研发、武备制造和骸影制造。
+4301312,复合燃料,Composite Fuel,B,2,工业物资,Industrial Supplies,1×2,1,2,2,12000,6000,,,,,images/Zenkov_Material_Monster_5.png,4301312,,用于方案研发和武备制造。
+4301313,电池套组,Battery Pack,B,2,工业物资,Industrial Supplies,2×1,2,1,2,9000,4500,,,,,images/Zenkov_Material_Monster_8.png,4301313,,用于方案研发和武备制造。
+4301321,活性结晶,Reactive Crystal,A,3,工业物资,Industrial Supplies,1×1,1,1,1,59000,59000,,,,,images/Zenkov_Material_Monster_3.png,4301321,,用于方案研发、武备制造和骸影制造。
+4301322,联结燃料,Linked Fuel,A,3,工业物资,Industrial Supplies,3×2,3,2,6,172000,28667,,,,,images/Zenkov_Material_Monster_6.png,4301322,,用于方案研发和武备制造。
+4301323,电池阵列,Battery Array,A,3,工业物资,Industrial Supplies,2×3,2,3,6,138000,23000,,,,,images/Zenkov_Material_Monster_9.png,4301323,,用于方案研发和武备制造。
+4311000,微创药剂,Minor Trauma Medicine,C,1,战术装备,Tactical Equipment,1×2,1,2,2,500,250,,,,,images/Zenkov_Consumables_001.png,4311000,,使用后，在20秒内为当前代理人回复15%最大生命值，受到攻击时效果中断。重复使用时刷新药品的生命值恢复时长。
+4311001,愈伤药剂,Wound-Mending Medicine,B,2,战术装备,Tactical Equipment,1×1,1,1,1,2500,2500,,,,,images/Zenkov_Consumables_002.png,4311001,,使用后，在15秒内为当前代理人回复25%最大生命值，受到攻击时效果中断。重复使用时刷新药品的生命值恢复时长。
+4311002,复原药剂,Restoration Medicine,A,3,战术装备,Tactical Equipment,1×1,1,1,1,32000,32000,,,,,images/Zenkov_Consumables_003.png,4311002,,使用后，在10秒内为当前代理人回复35%最大生命值，受到攻击时效果中断；同时30秒内免疫一次伤害。重复使用时刷新药品的生命值恢复时长以及免疫伤害的时长。
+4311003,焕生药剂,Revival Medicine,S,4,战术装备,Tactical Equipment,1×1,1,1,1,45000,45000,,,,,images/Zenkov_Consumables_004.png,4311003,,使用后，在3秒内为当前代理人回复50%最大生命值，受到攻击时效果中断；同时60秒内免疫一次伤害。重复使用时刷新药品的生命值恢复时长以及免疫伤害的时长。
+4311010,阻蚀药剂,Corruption-Inhibiting Medicine,C,1,战术装备,Tactical Equipment,2×1,2,1,2,500,250,,,,,images/Zenkov_Consumables_005.png,4311010,,使用后，在20秒内为全队回复5%的已损失生命值上限，受到攻击时效果中断。重复使用时刷新药品的生命值上限恢复时长。
+4311011,抗蚀药剂,Corruption Resistance Medicine,B,2,战术装备,Tactical Equipment,2×1,2,1,2,2500,1250,,,,,images/Zenkov_Consumables_006.png,4311011,,使用后，在10秒内为全队回复10%的已损失生命值上限，受到攻击时效果中断。重复使用时刷新药品的生命值上限恢复时长。
+4311012,祛蚀药剂,Corruption Purge Medicine,A,3,战术装备,Tactical Equipment,2×1,2,1,2,32000,16000,,,,,images/Zenkov_Consumables_007.png,4311012,,使用后，在5秒内为全队回复15%的已损失生命值上限，受到攻击时效果中断；同时在30秒内，使全队角色免疫下一次受到的侵蚀突袭造成的侵蚀值增长。重复使用时刷新药品的生命值上限恢复时长与免疫侵蚀突袭的时长。
+4311013,净蚀药剂,Corruption Cleanse Medicine,S,4,战术装备,Tactical Equipment,2×1,2,1,2,50000,25000,,,,,images/Zenkov_Consumables_008.png,4311013,,使用后，在1秒内为全队回复20%的已损失生命值上限，受到攻击时效果中断；同时在60秒内，使全队角色免疫下一次受到的侵蚀突袭造成的侵蚀值增长。重复使用时刷新药品的生命值上限恢复时长与免疫侵蚀突袭的时长。
+4320271,传奇武备·强攻-Lv.60,Legendary Gear: Attack - Lv. 60,Z,5,战术装备,Tactical Equipment,2×3,2,3,6,950000,158333,,,,,images/Zenkov_WeaponZ_001.png,4320271,,暴击伤害提升40%；代理人命中敌人且暴击后，自身攻击力提升20%，敌人防御力降低10%，持续5秒，重复触发刷新持续时间。
+4320272,传奇武备·击破-Lv.60,Legendary Gear: Stun - Lv. 60,Z,5,战术装备,Tactical Equipment,3×2,3,2,6,1000000,166667,,,,,images/Zenkov_WeaponZ_006.png,4320272,,冲击力提升20%；使敌人进入失衡状态时，全队回复30点能量或30点闪能或30点锐能，每20秒最多触发一次；代理人命中处于失衡状态下的敌人时，目标的失衡易伤倍率提升30%。
+4320273,传奇武备·异常-Lv.60,Legendary Gear: Anomaly - Lv. 60,Z,5,战术装备,Tactical Equipment,2×3,2,3,6,1050000,175000,,,,,images/Zenkov_WeaponZ_003.png,4320273,,属性异常积蓄效率提升20%；代理人使敌人进入属性异常状态后，其防御力下降20%，且受到的属性异常伤害提升20%，持续10秒，重复触发刷新时间。
+4320274,传奇武备·支援-Lv.60,Legendary Gear : Support - Lv. 60,Z,5,战术装备,Tactical Equipment,2×1,2,1,2,1100000,550000,,,,,images/Zenkov_WeaponZ_007.png,4320274,,能量或闪能获取效率提升20%；发动[强化特殊技]时，全队代理人造成的伤害提升30%，[强化特殊技]无视目标10%的伤害抗性。持续15秒，重复触发刷新时间。
+4320275,传奇武备·命破-Lv.60,Legendary Gear: Rupture - Lv. 60,Z,5,战术装备,Tactical Equipment,1×2,1,2,2,1200000,600000,,,,,images/Zenkov_WeaponZ_005.png,4320275,,贯穿伤害提升20%；代理人发动[终结技]后，自身暴击率提升25%，暴击伤害提升50%，持续10秒，重复触发时刷新持续时间。
+4320276,传奇武备·防护-Lv.60,Legendary Gear: Defense - Lv. 60,Z,5,战术装备,Tactical Equipment,2×3,2,3,6,1150000,191667,,,,,images/Zenkov_WeaponZ_009.png,4320276,,喧响值获得效率提升20%；代理人发动[招架支援]时，全队回复能量2点，敌人防御力降低20%，持续10秒，重复触发时刷新时长。
+4320277,传奇武备·强攻·改-Lv.60,Legendary Gear: Attack - Modified - Lv. 60,Z,5,战术装备,Tactical Equipment,3×2,3,2,6,1100000,183333,,,,,images/Zenkov_WeaponZ_002.png,4320277,,对失衡敌人的伤害提升40%；代理人命中失衡敌人后，自身暴击率提升20%，暴击伤害提升40%，持续10秒，重复触发刷新持续时间。
+4320278,传奇武备·异常·改-Lv.60,Legendary Gear: Anomaly - Modified - Lv. 60,Z,5,战术装备,Tactical Equipment,1×2,1,2,2,1200000,600000,,,,,images/Zenkov_WeaponZ_004.png,4320278,,异常精通提升40点；代理人造成属性异常伤害或紊乱时，全队代理人造成的属性异常以及紊乱伤害提升10%，且无视5%全属性伤害抗性，持续10秒，最多可叠加3层，重复触发刷新时间。
+4320279,传奇武备·支援·改-Lv.60,Legendary Gear: Support - Modified - Lv. 60,Z,5,战术装备,Tactical Equipment,1×2,1,2,2,1250000,625000,,,,,images/Zenkov_WeaponZ_008.png,4320279,,喧响值获得效率提升20%；代理人攻击命中敌方时，敌人防御力降低40%，且承受的属性异常伤害提升30%，持续10秒，重复触发刷新持续时间。
+4320280,传奇武备·锋御-Lv.60,Legendary Gear: Armorer - Lv. 60,Z,5,战术装备,Tactical Equipment,3×2,3,2,6,1250000,208333,,,,,images/Zenkov_WeaponZ_010.png,4320280,,代理人防御力提升20%。代理人攻击命中敌人时，使自身暴击率提升25%，持续10秒，重复触发刷新时间。若暴击率超过100%，每超过1%，自身锐化伤害提升0.3%。
+4323102,基础武备·通用-Lv.20,Basic Gear: General - Lv.20,C,1,战术装备,Tactical Equipment,1×2,1,2,2,7500,3750,,,,,images/Zenkov_WeaponC_001.png,4323102,,提供代理人所需的基础属性。
+4325201,进阶武备·强攻-Lv.20,Advanced Gear: Attack - Lv.20,B,2,战术装备,Tactical Equipment,2×3,2,3,6,17750,2958,,,,,images/Zenkov_WeaponB_001.png,4325201,,提供强攻代理人所需的进阶属性。
+4325202,进阶武备·击破-Lv.20,Advanced Gear: Stun - Lv.20,B,2,战术装备,Tactical Equipment,1×1,1,1,1,17750,17750,,,,,images/Zenkov_WeaponB_004.png,4325202,,提供击破代理人所需的进阶属性。
+4325203,进阶武备·异常-Lv.20,Advanced Gear: Anomaly - Lv.20,B,2,战术装备,Tactical Equipment,2×2,2,2,4,17750,4438,,,,,images/Zenkov_WeaponB_002.png,4325203,,提供异常代理人所需的进阶属性。
+4325204,进阶武备·支援-Lv.20,Advanced Gear: Support - Lv.20,B,2,战术装备,Tactical Equipment,1×1,1,1,1,17750,17750,,,,,images/Zenkov_WeaponB_005.png,4325204,,提供支援代理人所需的进阶属性。
+4325205,进阶武备·命破-Lv.20,Advanced Gear: Rupture - Lv.20,B,2,战术装备,Tactical Equipment,1×2,1,2,2,17750,8875,,,,,images/Zenkov_WeaponB_003.png,4325205,,提供命破代理人所需的进阶属性。
+4325206,进阶武备·防护-Lv.20,Advanced Gear: Defense - Lv.20,B,2,战术装备,Tactical Equipment,1×2,1,2,2,17750,8875,,,,,images/Zenkov_WeaponB_006.png,4325206,,提供防护代理人所需的进阶属性。
+4325207,进阶武备·锋御-Lv.20,Advanced Gear: Armorer - Lv.20,B,2,战术装备,Tactical Equipment,2×1,2,1,2,17750,8875,,,,,images/Zenkov_WeaponB_008.png,4325207,,提供锋御代理人所需的进阶属性。
+4325301,特化武备·强攻-Lv.30,Specialized Gear: Attack - Lv.30,A,3,战术装备,Tactical Equipment,3×2,3,2,6,156000,26000,,,,,images/Zenkov_WeaponA_001.png,4325301,,提供强攻代理人所需的特化属性。
+4325302,特化武备·击破-Lv.30,Specialized Gear: Stun - Lv.30,A,3,战术装备,Tactical Equipment,1×2,1,2,2,156000,78000,,,,,images/Zenkov_WeaponA_004.png,4325302,,提供击破代理人所需的特化属性。
+4325303,特化武备·异常-Lv.30,Specialized Gear: Anomaly - Lv.30,A,3,战术装备,Tactical Equipment,1×1,1,1,1,156000,156000,,,,,images/Zenkov_WeaponA_002.png,4325303,,提供异常代理人所需的特化属性。
+4325304,特化武备·支援-Lv.30,Specialized Gear: Support - Lv.30,A,3,战术装备,Tactical Equipment,2×2,2,2,4,156000,39000,,,,,images/Zenkov_WeaponA_005.png,4325304,,提供支援代理人所需的特化属性。
+4325305,特化武备·命破-Lv.30,Specialized Gear: Rupture - Lv.30,A,3,战术装备,Tactical Equipment,2×2,2,2,4,156000,39000,,,,,images/Zenkov_WeaponA_003.png,4325305,,提供命破代理人所需的特化属性。
+4325306,特化武备·防护-Lv.30,Specialized Gear: Defense - Lv.30,A,3,战术装备,Tactical Equipment,2×1,2,1,2,156000,78000,,,,,images/Zenkov_WeaponA_006.png,4325306,,提供防护代理人所需的特化属性。
+4325307,特化武备·锋御-Lv.30,Specialized Gear: Armorer - Lv.30,A,3,战术装备,Tactical Equipment,3×2,3,2,6,156000,26000,,,,,images/Zenkov_WeaponA_008.png,4325307,,提供锋御代理人所需的特化属性。
+4325401,高阶武备·强攻-Lv.40,High-Grade Gear: Attack - Lv.40,S,4,战术装备,Tactical Equipment,2×3,2,3,6,140000,23333,,,,,images/Zenkov_WeaponS_001.png,4325401,,暴击伤害提升30%；代理人命中敌人且暴击后，自身攻击力提升15%，持续5秒，重复触发刷新持续时间。
+4325402,高阶武备·击破-Lv.40,High-Grade Gear: Stun - Lv.40,S,4,战术装备,Tactical Equipment,1×2,1,2,2,145000,72500,,,,,images/Zenkov_WeaponS_006.png,4325402,,冲击力提升15%；代理人命中处于失衡状态下的敌人时，目标的失衡易伤倍率提升20%。
+4325403,高阶武备·异常-Lv.40,High-Grade Gear: Anomaly - Lv.40,S,4,战术装备,Tactical Equipment,1×1,1,1,1,150000,150000,,,,,images/Zenkov_WeaponS_003.png,4325403,,属性异常积蓄效率提升20%；代理人使敌人进入属性异常状态后，其受到的属性异常伤害提升30%，持续10秒，重复触发刷新时间。
+4325404,高阶武备·支援-Lv.40,High-Grade Gear: Support - Lv.40,S,4,战术装备,Tactical Equipment,2×2,2,2,4,155000,38750,,,,,images/Zenkov_WeaponS_007.png,4325404,,能量或闪能获取效率提升20%；发动[强化特殊技]时，全队代理人造成的伤害提升30%，持续10秒，重复触发刷新时间。
+4325405,高阶武备·命破-Lv.40,High-Grade Gear: Rupture - Lv.40,S,4,战术装备,Tactical Equipment,2×2,2,2,4,165000,41250,,,,,images/Zenkov_WeaponS_005.png,4325405,,生命值提升20%；发动[强化特殊技]时，提升自身20%贯穿伤害，持续10秒，重复触发刷新时间。
+4325406,高阶武备·防护-Lv.40,High-Grade Gear: Defense - Lv.40,S,4,战术装备,Tactical Equipment,1×1,1,1,1,160000,160000,,,,,images/Zenkov_WeaponS_009.png,4325406,,能量获取效率提升100%；发动[强化特殊技]时命中敌人时，目标的失衡易伤倍率提升20%，持续10秒。
+4325407,高阶武备·强攻·改-Lv.40,High-Grade Gear: Attack - Modified - Lv.40,S,4,战术装备,Tactical Equipment,2×3,2,3,6,155000,25833,,,,,images/Zenkov_WeaponS_002.png,4325407,,攻击力提升20%；代理人释放[强化特殊技]时，提升自身暴击伤害30%，持续10秒。
+4325408,高阶武备·异常·改-Lv.40,High-Grade Gear: Anomaly - Modified - Lv.40,S,4,战术装备,Tactical Equipment,1×2,1,2,2,165000,82500,,,,,images/Zenkov_WeaponS_004.png,4325408,,异常精通提升30点；代理人造成属性异常伤害或紊乱时，全队代理人造成的属性异常以及紊乱伤害无视5%全属性伤害抗性，持续10秒，最多可叠加3层，重复触发刷新时间。
+4325409,高阶武备·支援·改-Lv.40,High-Grade Gear: Support - Modified - Lv.40,S,4,战术装备,Tactical Equipment,2×1,2,1,2,170000,85000,,,,,images/Zenkov_WeaponS_008.png,4325409,,喧响值获得效率提升15%；换入前场时，全队伤害提升30%，持续20秒。
+4325410,高阶武备·锋御-Lv.40,High-Grade Gear: Armorer - Lv.40,S,4,战术装备,Tactical Equipment,2×3,2,3,6,170000,28333,,,,,images/Zenkov_WeaponS_011.png,4325410,,防御力提升15%。代理人发动强化特殊技时，自身锐化伤害提升15%，持续20秒，重复触发刷新时间。
+4325501,高阶武备·强攻-Lv.50,High-Grade Gear: Attack - Lv.50,S,4,战术装备,Tactical Equipment,1×2,1,2,2,175000,87500,,,,,images/Zenkov_WeaponS_001.png,4325501,,暴击伤害提升30%；代理人命中敌人且暴击后，自身攻击力提升15%，持续5秒，重复触发刷新持续时间。
+4325502,高阶武备·击破-Lv.50,High-Grade Gear: Stun - Lv.50,S,4,战术装备,Tactical Equipment,1×1,1,1,1,175000,175000,,,,,images/Zenkov_WeaponS_006.png,4325502,,冲击力提升15%；代理人命中处于失衡状态下的敌人时，目标的失衡易伤倍率提升20%。
+4325503,高阶武备·异常-Lv.50,High-Grade Gear: Anomaly - Lv.50,S,4,战术装备,Tactical Equipment,2×2,2,2,4,180000,45000,,,,,images/Zenkov_WeaponS_003.png,4325503,,属性异常积蓄效率提升20%；代理人使敌人进入属性异常状态后，其受到的属性异常伤害提升30%，持续10秒，重复触发刷新时间。
+4325504,高阶武备·支援-Lv.50,High-Grade Gear: Support - Lv.50,S,4,战术装备,Tactical Equipment,1×1,1,1,1,185000,185000,,,,,images/Zenkov_WeaponS_007.png,4325504,,能量或闪能获取效率提升20%；发动[强化特殊技]时，全队代理人造成的伤害提升30%，持续10秒，重复触发刷新时间。
+4325505,高阶武备·命破-Lv.50,High-Grade Gear: Rupture - Lv.50,S,4,战术装备,Tactical Equipment,1×2,1,2,2,195000,97500,,,,,images/Zenkov_WeaponS_005.png,4325505,,生命值提升20%；发动[强化特殊技]时，提升自身20%贯穿伤害，持续10秒，重复触发刷新时间。
+4325506,高阶武备·防护-Lv.50,High-Grade Gear: Defense - Lv.50,S,4,战术装备,Tactical Equipment,2×1,2,1,2,190000,95000,,,,,images/Zenkov_WeaponS_009.png,4325506,,能量获取效率提升100%；发动[强化特殊技]时命中敌人时，目标的失衡易伤倍率提升20%，持续10秒。
+4325507,高阶武备·强攻·改-Lv.50,High-Grade Gear: Attack - Modified - Lv.50,S,4,战术装备,Tactical Equipment,1×2,1,2,2,185000,92500,,,,,images/Zenkov_WeaponS_002.png,4325507,,攻击力提升20%；代理人释放[强化特殊技]时，提升自身暴击伤害30%，持续10秒。
+4325508,高阶武备·异常·改-Lv.50,High-Grade Gear: Anomaly - Modified - Lv.50,S,4,战术装备,Tactical Equipment,2×1,2,1,2,195000,97500,,,,,images/Zenkov_WeaponS_004.png,4325508,,异常精通提升30点；代理人造成属性异常伤害或紊乱时，全队代理人造成的属性异常以及紊乱伤害无视5%全属性伤害抗性，持续10秒，最多可叠加3层，重复触发刷新时间。
+4325509,高阶武备·支援·改-Lv.50,High-Grade Gear: Support - Modified - Lv.50,S,4,战术装备,Tactical Equipment,2×2,2,2,4,200000,50000,,,,,images/Zenkov_WeaponS_008.png,4325509,,喧响值获得效率提升15%；换入前场时，全队伤害提升30%，持续20秒。
+4325510,高阶武备·锋御-Lv.50,High-Grade Gear: Armorer - Lv.50,S,4,战术装备,Tactical Equipment,2×1,2,1,2,200000,100000,,,,,images/Zenkov_WeaponS_011.png,4325510,,防御力提升15%。代理人发动强化特殊技时，自身锐化伤害提升15%，持续20秒，重复触发刷新时间。
+4331501,基础抗蚀器,Base Anti-Corruption Device,C,1,战术装备,Tactical Equipment,1×2,1,2,2,7500,3750,,,,,images/Zenkov_EquipErosion_001.png,4331501,,装备后，队伍受到的侵蚀值降低10%，队伍中代理人受到的伤害降低10%。
+4331502,进阶抗蚀器,Advanced Anti-Corruption Device,B,2,战术装备,Tactical Equipment,1×2,1,2,2,27500,13750,,,,,images/Zenkov_EquipErosion_002.png,4331502,,装备后，队伍受到的侵蚀值降低25%，队伍中代理人受到的伤害降低20%。
+4331503,特化抗蚀器,Specialized Anti-Corruption Device,A,3,战术装备,Tactical Equipment,1×2,1,2,2,230000,115000,,,,,images/Zenkov_EquipErosion_003.png,4331503,,装备后，队伍受到的侵蚀值降低40%，队伍中代理人受到的伤害降低30%。
+4331504,高阶抗蚀器,High-Grade Anti-Corruption Device,S,4,战术装备,Tactical Equipment,1×2,1,2,2,386000,193000,,,,,images/Zenkov_EquipErosion_004.png,4331504,,装备后，队伍受到的侵蚀值降低55%，队伍中代理人受到的伤害降低45%。
+4333511,基础异体刃·格挡,Base Blade of the Other: Block,C,1,战术装备,Tactical Equipment,2×1,2,1,2,16800,8400,,,,,images/Zenkov_EquipPyrois_001.png,4333511,,"装备后获得[精准格挡]、[相位突进]、[强力斩击]、[迷障破除]四种异体技能力。
+
+〈精准格挡强化〉
+精准格挡即使未成功也可触发闪避效果。
+
+对等级在20级以上的敌人使用强斩时造成的伤害降低50%。"
+4333512,进阶异体刃·格挡,Advanced Blade of the Other: Block,B,2,战术装备,Tactical Equipment,2×1,2,1,2,55000,27500,,,,,images/Zenkov_EquipPyrois_002.png,4333512,,"装备后获得[精准格挡]、[相位突进]、[强力斩击]、[迷障破除]四种异体技能力。
+
+〈精准格挡强化〉
+精准格挡即使未成功也可触发闪避效果。
+
+对等级在40级以上的敌人使用强斩时造成的伤害降低50%。"
+4333513,特化异体刃·格挡,Specialized Blade of the Other: Block,A,3,战术装备,Tactical Equipment,3×2,3,2,6,300000,50000,,,,,images/Zenkov_EquipPyrois_003.png,4333513,,"装备后获得[精准格挡]、[相位突进]、[强力斩击]、[迷障破除]四种异体技能力。
+
+〈精准格挡强化〉
+强化一：发动强力斩击命中普通/精英/首领敌人时，降低全队侵蚀值10%/30%/60%，并回复全队生命值2.5%/3.5%/5%。
+
+强化二：精准格挡即使未成功也可触发闪避效果。
+
+对等级在60级以上的敌人使用强斩时造成的伤害降低50%。"
+4333514,高阶异体刃·格挡,High-Grade Blade of the Other: Block,S,4,战术装备,Tactical Equipment,2×1,2,1,2,550000,275000,,,,,images/Zenkov_EquipPyrois_004.png,4333514,,"装备后获得[精准格挡]、[相位突进]、[强力斩击]、[迷障破除]四种异体技能力。
+
+〈精准格挡强化〉
+强化一：发动强力斩击命中普通/精英/首领敌人时，降低全队侵蚀值10%/30%/60%，并回复全队生命值5%/7.5%/10%。
+
+强化二：精准格挡即使未成功也可触发闪避效果。"
+4333522,进阶异体刃·强斩,Advanced Blade of the Other: Powerslash,B,2,战术装备,Tactical Equipment,2×2,2,2,4,55000,13750,,,,,images/Zenkov_EquipPyrois_005.png,4333522,,"装备后获得[精准格挡]、[相位突进]、[强力斩击]、[迷障破除]四种异体技能力。
+
+〈强力斩击强化〉
+精准格挡对普通/精英/首领敌人累积的失衡值分别提升100%/50%/25%。
+
+对等级在40级以上的敌人使用强斩时造成的伤害降低50%。"
+4333523,特化异体刃·强斩,Specialized Blade of the Other: Powerslash,A,3,战术装备,Tactical Equipment,2×2,2,2,4,300000,75000,,,,,images/Zenkov_EquipPyrois_006.png,4333523,,"装备后获得[精准格挡]、[相位突进]、[强力斩击]、[迷障破除]四种异体技能力。
+
+〈强力斩击强化〉
+强化一：对精英或首领敌人发动强力斩击时，即使不位于敌人身后，也有35%概率造成决算效果，额外造成50%伤害。
+
+强化二：精准格挡对普通/精英/首领敌人累积的失衡值分别提升100%/50%/25%。
+
+对等级在60级以上的敌人使用强斩时造成的伤害降低50%。"
+4333524,高阶异体刃·强斩,High-Grade Blade of the Other: Powerslash,S,4,战术装备,Tactical Equipment,2×2,2,2,4,520000,130000,,,,,images/Zenkov_EquipPyrois_007.png,4333524,,"装备后获得[精准格挡]、[相位突进]、[强力斩击]、[迷障破除]四种异体技能力。
+
+〈强力斩击强化〉
+强化一：对精英或首领敌人发动强力斩击时，即使不位于敌人身后，也有75%概率造成决算效果，额外造成50%伤害。
+
+强化二：精准格挡对普通/精英/首领敌人累积的失衡值分别提升100%/50%/25%。"
+4333532,进阶异体刃·突进,Advanced Blade of the Other: Rush,B,2,战术装备,Tactical Equipment,2×3,2,3,6,55000,9167,,,,,images/Zenkov_EquipPyrois_008.png,4333532,,"装备后获得[精准格挡]、[相位突进]、[强力斩击]、[迷障破除]四种异体技能力。
+
+〈相位突进强化〉
+击败首领敌人后回复1次异体刃使用次数。
+
+对等级在40级以上的敌人使用强斩时造成的伤害降低50%。"
+4333533,特化异体刃·突进,Specialized Blade of the Other: Rush,A,3,战术装备,Tactical Equipment,2×1,2,1,2,300000,150000,,,,,images/Zenkov_EquipPyrois_009.png,4333533,,"装备后获得[精准格挡]、[相位突进]、[强力斩击]、[迷障破除]四种异体技能力。
+
+〈相位突进强化〉
+强化一：若目标处于恶噪护盾强化状态，对普通/精英/首领敌人额外削减100%/50%/30%恶噪护盾；对未入战的普通/精英/首领敌人发动强力斩击时，额外累积100%/30%/15%失衡值。
+
+强化二：击败首领敌人后回复1次异体刃使用次数。
+
+对等级在60级以上的敌人使用强斩时造成的伤害降低50%。"
+4333534,高阶异体刃·突进,High-Grade Blade of the Other: Rush,S,4,战术装备,Tactical Equipment,2×2,2,2,4,580000,145000,,,,,images/Zenkov_EquipPyrois_010.png,4333534,,"装备后获得[精准格挡]、[相位突进]、[强力斩击]、[迷障破除]四种异体技能力。
+
+〈相位突进强化〉
+强化一：若目标处于恶噪护盾强化状态，对普通/精英/首领敌人额外削减100%/50%/30%恶噪护盾；对未入战的普通/精英/首领敌人发动强力斩击时，额外累积100%/50%/25%失衡值。
+
+强化二：击败首领敌人后回复1次异体刃使用次数。"
+4334206,骸影·黄金邦布,Etheric Phantom: Golden Bangboo,A,3,战术装备,Tactical Equipment,2×1,2,1,2,32000,16000,,,,,images/Zenkov_MonsterSkill_013_A.png,4334206,,使用后，可化身为黄金邦布的幻影，搜索容器所需时间缩短至通常所需时间的30%（该效果无法与其他同名效果叠加)。化身期间不受恶噪容器的侵蚀，且可跳过保险箱的[信号校准]和长按[撬锁]阶段。
+4334207,骸影·猎血清道夫,Etheric Phantom: Sanguine Sweeper,A,3,战术装备,Tactical Equipment,2×1,2,1,2,32000,16000,,,,,images/Zenkov_MonsterSkill_010_A.png,4334207,,使用后，可召唤猎血清道夫的幻影，为所有代理人回复80/80/80点能量/闪能/锐能值。
+4334208,骸影·蛮横力士,Etheric Phantom: Rampant Brute,A,3,战术装备,Tactical Equipment,1×1,1,1,1,32000,32000,,,,,images/Zenkov_MonsterSkill_011_A.png,4334208,,使用后，可化身为蛮横力士的幻影，将附近小范围内敌人牵引至中心；对普通/精英/首领敌人分别造成其生命值上限100%/30%/10%的伤害。对生命值大于50%的敌人额外造成30%伤害。牵引了3名及以上敌人时，会立即消灭其中的普通及精英敌人。
+4334301,骸影·凶魁愚者,Etheric Phantom: Heretic Jester,S,4,战术装备,Tactical Equipment,1×1,1,1,1,55000,55000,,,,,images/Zenkov_MonsterSkill_002_S.png,4334301,,使用后，可化身为凶魁愚者的幻影，进入短暂的隐匿状态并脱离战斗。隐匿状态中点按「普通攻击」，立即消灭命中的普通/精英敌人，对首领敌人造成其生命值上限20%的伤害。
+4334303,骸影·蝎骸,Etheric Phantom: Scorpse,S,4,战术装备,Tactical Equipment,1×2,1,2,2,50000,25000,,,,,images/Zenkov_MonsterSkill_004_S.png,4334303,,使用后，可召唤蝎骸的幻影，对附近范围内的普通/精英/首领敌人分别造成其生命值上限100%/50%/20%的伤害。
+4334304,骸影·色雷斯人,Etheric Phantom: Thracian,S,4,战术装备,Tactical Equipment,2×1,2,1,2,50000,25000,,,,,images/Zenkov_MonsterSkill_012_S.png,4334304,,使用后，可化身为色雷斯人的幻影，对普通/精英/首领敌人分别造成其生命值上限100%/50%/15%的伤害，并破除敌人100%的恶噪护盾值。（对猎犬·乌利迪姆则可破除其66%的恶噪护盾值）
+4334305,骸影·畸变骸蚁,Etheric Phantom: Mutant Formicarrier,A,3,战术装备,Tactical Equipment,2×2,2,2,4,32000,8000,,,,,images/Zenkov_MonsterSkill_001_A.png,4334305,,使用后，可化身为畸变骸蚁的幻影，进入一段时间的隐匿状态并脱离战斗状态。
+4334308,骸影·索贝克,Etheric Phantom: Sobek,S,4,战术装备,Tactical Equipment,1×2,1,2,2,50000,25000,,,,,images/Zenkov_MonsterSkill_005_S.png,4334308,,使用后，可召唤索贝克的幻影，制造风场牵引范围内的敌人；对普通/精英/首领敌人分别造成其生命值上限100%/30%/10%的伤害。同时为全队代理人施加生命值上限50%的护盾，持续20秒，护盾存在期间抗打断等级提升。
+4334309,骸影·赫由托,Etheric Phantom: Haytor,S,4,战术装备,Tactical Equipment,2×1,2,1,2,50000,25000,,,,,images/Zenkov_MonsterSkill_006_S.png,4334309,,使用后，可化身为赫由托的幻影，对普通/精英/首领敌人分别造成其生命值上限100%/50%/20%的伤害；对生物类敌人和多佩冈亚额外造成50%伤害。
+4334311,骸影·名可名,Etheric Phantom: Unfathomable,S,4,战术装备,Tactical Equipment,1×2,1,2,2,50000,25000,,,,,images/Zenkov_MonsterSkill_009_S.png,4334311,,使用后，可化身为名可名的幻影，对普通/精英/首领敌人分别造成其生命值上限100%/50%/20%的伤害；命中处于任意异常状态下的敌人时，触发一次[极性紊乱]，伤害为原本[紊乱]伤害的100%。
+4334403,骸影·焚昼余火,Etheric Phantom: Scorched Horizon,Z,5,战术装备,Tactical Equipment,1×2,1,2,2,200000,100000,,,,,images/Zenkov_MonsterSkill_007_Z.png,4334403,,使用后，可化身为焚昼余火的幻影，对普通/精英/首领敌人分别造成其生命值上限100%/50%/20%的伤害，快速积攒敌人100%的失衡值，并延长失衡时间3秒。
+4334404,骸影·太初梦魇,Etheric Phantom: Primordial Nightmare,Z,5,战术装备,Tactical Equipment,2×1,2,1,2,200000,100000,,,,,images/Zenkov_MonsterSkill_008_Z.png,4334404,,使用后，可化身为太初梦魇的幻影，对普通/精英/首领敌人分别造成其生命值上限100%/100%/35%的伤害。
+4340102,风蚀公路汽车旅馆二层,"Windworn Highway Motel, 2F",S,4,音像文件,Audio-Visual Files,1×1,1,1,1,400000,400000,,,,,images/Zenkov_Key_002.png,4340102,,使用后，可解除城郊幻境-风蚀公路-汽车旅馆-二楼房间的门禁获得大量物资。
+4340201,无力野人镇芝邦邦餐厅,"Cheezburg Bistro, Bunless Bae Town",S,4,音像文件,Audio-Visual Files,1×1,1,1,1,340000,340000,,,,,images/Zenkov_Key_005.png,4340201,,使用后，可解除城郊幻境-无力野人镇-芝邦邦餐厅-储物室的门禁获得大量物资。
+4340202,风蚀公路加油站,Windworn Highway Gas Station,S,4,音像文件,Audio-Visual Files,1×2,1,2,2,400000,200000,,,,,images/Zenkov_Key_004.png,4340202,,使用后，可解除城郊幻境-风蚀公路-加油站-东侧办公室的门禁获得大量物资。
+4340203,无力野人镇仓储中心二层板房,"Bunless Bae Town Storage Center, 2F Prefab Building",S,4,音像文件,Audio-Visual Files,1×1,1,1,1,460000,460000,,,,,images/Zenkov_Key_006.png,4340203,,使用后，可解除城郊幻境-无力野人镇-仓储中心-板房二层的门禁获得大量物资。
+4340204,绮梦沙滩魅影水族馆西门,"Phantom Aquarium West Gate, Fantasy Beach",S,4,音像文件,Audio-Visual Files,2×1,2,1,2,460000,230000,,,,,images/Zenkov_Key_011.png,4340204,,使用后，可解除城郊幻境-绮梦沙滩-魅影水族馆西侧大门的门禁获得大量物资。
+4340206,六昏街录像店一楼,"Random Play, 1F, Six Dusk Street",S,4,音像文件,Audio-Visual Files,2×1,2,1,2,280000,140000,,,,,images/Zenkov_Key_017.png,4340206,,使用后，可解除雅努斯幻境-六昏街-录像店一楼房间的门禁获得大量物资。
+4340207,白鸽二期工程顶层,Dove Phase II Project - Top Floor,S,4,音像文件,Audio-Visual Files,1×1,1,1,1,280000,280000,,,,,images/Zenkov_Key_019.png,4340207,,使用后，可解除雅努斯幻境-工业园-二期工程-顶层房间的门禁获得大量物资。
+4340208,光映中心二层会客室,"Lumina Central, 2F Reception Room",S,4,音像文件,Audio-Visual Files,1×2,1,2,2,340000,170000,,,,,images/Zenkov_Key_022.png,4340208,,使用后，可解除雅努斯幻境-光映中心二层-会客室一的门禁获得大量物资。
+4340209,光映中心一层休息室,"Lumina Central, 1F Lounge",S,4,音像文件,Audio-Visual Files,1×1,1,1,1,500000,500000,,,,,images/Zenkov_Key_023.png,4340209,,使用后，可解除雅努斯幻境-光映中心一层-休息室的门禁获得大量物资。
+4340301,巴哈姆特仓库二层,"Bahamut Warehouse, 2F",Z,5,音像文件,Audio-Visual Files,2×1,2,1,2,1150000,575000,,,,,images/Zenkov_Key_008.png,4340301,,使用后，可解除城郊幻境-巴哈姆特仓库-二层控制室的门禁获得大量物资。
+4340302,光映中心顶层会议室,"Lumina Central, Top-Floor Conference Room",Z,5,音像文件,Audio-Visual Files,1×2,1,2,2,1150000,575000,,,,,images/Zenkov_Key_024.png,4340302,,使用后，可解除雅努斯幻境-光映中心-顶层会议室的门禁获得大量物资。
+4360001,赭石结晶,Hematite Crystal,A,3,收藏纪念,Collectibles & Commemorative,2×1,2,1,2,340000,170000,,,,,images/Zenkov_Collection_001.png,4360001,,蕴含着以太能量的特殊结晶，表面是类似赭石的黑色与红褐色。摸起来烫烫的，总觉得会突然爆炸…
+4360002,稳压分流器,Stable Voltage Divider,S,4,收藏纪念,Collectibles & Commemorative,1×2,1,2,2,1090000,545000,,,,,images/Zenkov_Collection_002.png,4360002,,「有用工」出品的稳压分流器，在民用和工业领域均有应用，可以自动调整电流强弱，确保输出端电压始终稳定在安全范围。
+4360004,电路核心,Circuit Core,A,3,收藏纪念,Collectibles & Commemorative,2×2,2,2,4,470000,117500,,,,,images/Zenkov_Collection_004.png,4360004,,「玛瑟尔集团」出品的电路核心，广泛应用于邦布制造以及各式设备中。小小一片，超级耐电！
+4360006,信号探测器,Signal Detector,S,4,音像文件,Audio-Visual Files,2×2,2,2,4,1300000,325000,,,,,images/Zenkov_Collection_006.png,4360006,,「HIA」出品，可以根据所需信号类型进行调频追踪的特制探测器。唯一的问题是，使用者常常搞不懂是看目镜还是看屏幕。
+4360007,界限测量仪,Limit Gauge,S,4,音像文件,Audio-Visual Files,2×2,2,2,4,1750000,437500,,,,,images/Zenkov_Collection_007.png,4360007,,「HIA」出品的「塞勒斯界限」测量仪，是检测空洞活性状态的关键设备。空洞有界限，但调查员的前路永无界限！
+4360008,机密资料,Classified Intel,S,4,音像文件,Audio-Visual Files,3×2,3,2,6,1200000,200000,,,,,images/Zenkov_Collection_008.png,4360008,,从空洞中搜集来的机密资料主机，似乎来自防卫军的某支队伍。禁止偷偷查阅，偷看也只能看一眼！
+4360009,战术电脑,Tactical Computer,S,4,音像文件,Audio-Visual Files,3×2,3,2,6,1300000,216667,,,,,images/Zenkov_Collection_009.png,4360009,,防卫军配备的特制战术电脑，具备防震，防水，防尘等常规战术特性，可以应用于多种战术场合，但是千万千万不要按那个红色的按钮！
+4360011,《星徽骑士典藏版》,Starlight Knight Collector's Edition,Z,5,音像文件,Audio-Visual Files,4×3,4,3,12,1400000,116667,,,,,images/Zenkov_Collection_011.png,4360011,,《星徽骑士典藏版》录像带。作为星徽骑士原始星的特别纪念版，其中收录了三位骑士与「黑洞」的独家战斗集锦，更有骑士飞踢的专业动作解析。是每一位星徽骑士粉丝梦想收藏的无上至宝！
+4360013,《苦情慢歌》,Heartbreak Ballad,Z,5,音像文件,Audio-Visual Files,2×3,2,3,6,1400000,233333,,,,,images/Zenkov_Collection_013.png,4360013,,「赋格」音乐出品的经典悲情歌曲合集。也许是受到了以太侵蚀的影响，唱片播放出的音乐不仅悲伤，更是寒彻心扉，让人不禁想吃顿火锅暖暖身子。
+4360015,调频电视,Signal Search TV,Z,5,音像文件,Audio-Visual Files,4×3,4,3,12,1800000,150000,,,,,images/Zenkov_Collection_015.png,4360015,,不知名品牌的老式调频电视，信号十分不稳定，但却因为显像管老化反而能呈现出独特的画面质感，被很多喜爱艺术的邦布推崇。
+4360022,白菜布摆件,Cabbooge Ornament,S,4,收藏纪念,Collectibles & Commemorative,2×2,2,2,4,980000,245000,,,,,images/Zenkov_Collection_025.png,4360022,,「三Z设计工作室」出品的邦布摆件，小小的白菜，又白又菜。
+4360023,茄子布摆件,Auboogine Ornament,S,4,收藏纪念,Collectibles & Commemorative,3×2,3,2,6,980000,163333,,,,,images/Zenkov_Collection_026.png,4360023,,「三Z设计工作室」出品的邦布摆件，土豆布和青椒布是他的大哥和二哥。
+4360024,萝布摆件,Boonip Ornament,S,4,收藏纪念,Collectibles & Commemorative,3×3,3,3,9,980000,108889,,,,,images/Zenkov_Collection_027.png,4360024,,「三Z设计工作室」出品的邦布摆件，有什么事要找我这位小萝布呢？
+4360025,菠萝布摆件,Boonapple Ornament,S,4,收藏纪念,Collectibles & Commemorative,2×3,2,3,6,980000,163333,,,,,images/Zenkov_Collection_028.png,4360025,,「三Z设计工作室」出品的邦布摆件，你才像榴莲，你全家都像榴莲！
+4360026,椰布摆件,Booboonut Ornament,S,4,收藏纪念,Collectibles & Commemorative,1×1,1,1,1,980000,980000,,,,,images/Zenkov_Collection_029.png,4360026,,「三Z设计工作室」出品的邦布摆件，椰！
+4360027,西瓜布摆件,Watermel-en Ornament,S,4,收藏纪念,Collectibles & Commemorative,2×2,2,2,4,980000,245000,,,,,images/Zenkov_Collection_030.png,4360027,,「三Z设计工作室」出品的邦布摆件，我这瓜保熟的。
+4360028,西蓝布摆件,Boorocoli Ornament,S,4,收藏纪念,Collectibles & Commemorative,4×3,4,3,12,980000,81667,,,,,images/Zenkov_Collection_031.png,4360028,,「三Z设计工作室」出品的邦布摆件，艺术，就是西蓝花！
+4360029,番茄布摆件,Boomato Ornament,S,4,收藏纪念,Collectibles & Commemorative,2×2,2,2,4,980000,245000,,,,,images/Zenkov_Collection_032.png,4360029,,「三Z设计工作室」出品的邦布摆件，你有见过我的好朋友鸡蛋布吗？
+4360030,玉米布摆件,Corn Cobboo Ornament,S,4,收藏纪念,Collectibles & Commemorative,2×1,2,1,2,980000,490000,,,,,images/Zenkov_Collection_033.png,4360030,,「三Z设计工作室」出品的邦布摆件，据说放在火上有机会变成爆米花布。
+4360031,燃油汽水摆件,Nitro-Fuel Soda Ornament,Z,5,收藏纪念,Collectibles & Commemorative,2×1,2,1,2,1300000,650000,,,,,images/Zenkov_Collection_034.png,4360031,,「三Z设计工作室」出品的邦布摆件，燃油饮里加满气，喝到嘴里有力气！
+4360032,脆皮煎饺摆件,Crispy Pan-Fried Dumpling Ornament,Z,5,收藏纪念,Collectibles & Commemorative,2×2,2,2,4,1300000,325000,,,,,images/Zenkov_Collection_035.png,4360032,,「三Z设计工作室」出品的邦布摆件，我头上有煎饺，我脸上有葱花！
+4360033,奶油布丁摆件,Cream Pudding Ornament,Z,5,收藏纪念,Collectibles & Commemorative,3×2,3,2,6,1300000,216667,,,,,images/Zenkov_Collection_036.png,4360033,,「三Z设计工作室」出品的邦布摆件，火锅热辣嘶哈嘶哈，奶油布丁冰冰嘴巴。
+4360034,嗯呢钟（午夜黑）,En O'Clock (Midnight Black),Z,5,音像文件,Audio-Visual Files,3×2,3,2,6,1500000,250000,,,,,images/Zenkov_Collection_037.png,4360034,,「三Z设计工作室」出品的桌上闹钟，静谧午夜般的黑色，搭配「嗯呢呢」的白噪音，象征着一天美好的结束。
+4360035,嗯呢钟（白昼橙）,En O'Clock (Daylight Orange),Z,5,音像文件,Audio-Visual Files,2×2,2,2,4,1500000,375000,,,,,images/Zenkov_Collection_038.png,4360035,,「三Z设计工作室」出品的桌上闹钟，初升太阳般的橙红色，搭配「嗯呢嗯呢」的闹铃声，预示着一天美好的开始。
+4360036,邦哥大（檀木黑）,Boo-rick Phone (Ebony Black),Z,5,音像文件,Audio-Visual Files,2×2,2,2,4,1500000,375000,,,,,images/Zenkov_Collection_039.png,4360036,,「三Z设计工作室」出品的远距离对讲电话。打电话，就选「邦哥大」！吐槽聊天悄悄话，好用到爆炸！
+4360037,邦哥大（象牙白）,Boo-rick Phone (Ivory White),Z,5,音像文件,Audio-Visual Files,2×1,2,1,2,1500000,750000,,,,,images/Zenkov_Collection_040.png,4360037,,「三Z设计工作室」出品的远距离对讲电话。打电话，就选「邦哥大」！吐槽聊天悄悄话，好用到爆炸！
+4360038,猎犬獠牙,Hound Fang,A,3,工业物资,Industrial Supplies,2×2,2,2,4,98000,24500,,,,,images/Zenkov_CollectionA_001.png,4360038,,可用于方案研发的特殊以骸样本。
+4360039,骸影卡牌·提尔锋,Etheric Phantom Card: Tyrfing,A,3,收藏纪念,Collectibles & Commemorative,2×1,2,1,2,410000,205000,,,,,images/Zenkov_CollectionA_002.png,4360039,,战斗力垫底的[提尔锋]卡牌，但如果批量使用，也许能起到意想不到的效果。
+4360040,神秘海螺,Mystic Conch,A,3,收藏纪念,Collectibles & Commemorative,2×2,2,2,4,600000,150000,,,,,images/Zenkov_CollectionA_003.png,4360040,,有关于迷宫的问题，就问问神秘海螺吧！
+4360043,嗯呢钟（霜晓白）,En O'Clock (Icedawn White),Z,5,音像文件,Audio-Visual Files,3×4,3,4,12,1500000,125000,,,,,images/Zenkov_Collection_041.png,4360043,,「三Z设计工作室」出品的桌上闹钟，初冬破晓般的白色，配上「嗯呢呢」的整点报时。用来记录一整年的辛苦工作，最合适不过。
+4360044,邦哥大（琥珀橙）,Boo-rick Phone (Amber Orange),Z,5,音像文件,Audio-Visual Files,1×2,1,2,2,1500000,750000,,,,,images/Zenkov_Collection_042.png,4360044,,「三Z设计工作室」出品的远距离对讲电话。打电话，就选「邦哥大」！吐槽聊天悄悄话，好用到爆炸！
+4360045,闭路电视,CCTV,Z,5,音像文件,Audio-Visual Files,3×4,3,4,12,1800000,150000,,,,,images/Zenkov_Collection_045.png,4360045,,不知名品牌的老式闭路电视，说明标签上说必须要接入信号线才能输出视频信号，但找遍整个机身都看不到信号输入接口…
+4360046,赭石碎片,Hematite Shard,A,3,工业物资,Industrial Supplies,2×1,2,1,2,340000,170000,,,,,images/Zenkov_CollectionA_005.png,4360046,,"对高危调查进行大富豪投资后，会在容器中出现。
+蕴含特殊以太能量的结晶碎片，表面像烧红的炭块一般，灼热而危险。可用于方案研发。"
+4360057,红烧牛肉布摆件,Braised Beef Boodles Ornament,Z,5,收藏纪念,Collectibles & Commemorative,2×3,2,3,6,1550000,258333,,,,,images/Zenkov_Collection_074.png,4360057,,「三Z设计工作室」出品的邦布泡面摆件，是全丽都人都喜欢的经典口味。
+4360058,鲜虾鱼板布摆件,Shrimp Boodles Ornament,Z,5,收藏纪念,Collectibles & Commemorative,2×1,2,1,2,1050000,525000,,,,,images/Zenkov_Collection_075.png,4360058,,「三Z设计工作室」出品的邦布泡面摆件。鲜虾配鱼板，好吃到呐喊！
+4360059,香菇炖鸡布摆件,Mushroom Chicken Boodles Ornament,Z,5,收藏纪念,Collectibles & Commemorative,2×3,2,3,6,1300000,216667,,,,,images/Zenkov_Collection_076.png,4360059,,「三Z设计工作室」出品的邦布泡面摆件。但该口味似乎不受卫非地人欢迎，即便是空洞灾害来临要储备物资，也会将其留在货架上。
+4360060,酸菜布摆件,Pickled Cabbage Boodles Ornament,Z,5,收藏纪念,Collectibles & Commemorative,3×2,3,2,6,1050000,175000,,,,,images/Zenkov_Collection_077.png,4360060,,「三Z设计工作室」出品的邦布泡面摆件。又酸又菜，可可爱爱！
+4360061,祖母绿,Emerald,Z,5,珠宝饰品,Jewelry & Accessories,1×1,1,1,1,1100000,1100000,,,,,images/Zenkov_Collection_054.png,4360061,,由「狮心」切割处理后的宝石。碧绿的光泽仿佛翠绿花园的一隅，常被人们看作是生命力的象征。
+4360062,黄玉,Topaz,Z,5,珠宝饰品,Jewelry & Accessories,2×1,2,1,2,1100000,550000,,,,,images/Zenkov_Collection_055.png,4360062,,由「狮心」切割处理后的宝石。蜜酿般的黄色晶体内仿佛蕴含着满满元气，常被人们看作温暖与收获的象征。
+4360063,红宝石,Ruby,Z,5,珠宝饰品,Jewelry & Accessories,2×1,2,1,2,1500000,750000,,,,,images/Zenkov_Collection_056.png,4360063,,由「狮心」切割处理后的宝石。火焰一般的红色热烈而奔放，常被人们看作爱情或权力的象征。
+4360064,海蓝宝石,Aquamarine,Z,5,珠宝饰品,Jewelry & Accessories,1×1,1,1,1,1500000,1500000,,,,,images/Zenkov_Collection_057.png,4360064,,由「狮心」切割处理后的宝石。清透的蓝色映照着澄澈的心境。常被人们看作智慧的象征。
+4360065,封存资料·帕帕戈,Sealed Files: Papago,Z,5,音像文件,Audio-Visual Files,3×2,3,2,6,4000000,666667,,,,,images/Zenkov_Collection_078.png,4360065,,TOPS研究机构的封存资料，其中记录着帕帕戈空洞的相关研究成果。迷宫之道，或许就在其中。
+4360066,封存资料·黑水基地,Sealed Files: Darkwater Research Center,Z,5,音像文件,Audio-Visual Files,2×2,2,2,4,4000000,1000000,,,,,images/Zenkov_Collection_079.png,4360066,,TOPS研究机构的封存资料，其中记录着黑水基地的相关研究成果。或许能在其中找到变成超级调查员的办法？
+4360067,封存资料·以骸机械,Sealed Files: Ethereal Machines,Z,5,音像文件,Audio-Visual Files,2×3,2,3,6,4000000,666667,,,,,images/Zenkov_Collection_080.png,4360067,,TOPS研究机构的封存资料，其中记录着关于以骸机械技术的相关研究成果。我不做以骸啦！绳匠！
+4360068,封存资料·绝密,Sealed Files: Classified,Z,5,音像文件,Audio-Visual Files,2×2,2,2,4,4000000,1000000,,,,,images/Zenkov_Collection_081.png,4360068,,TOPS研究机构的封存资料，其中的记录都被加密处理过，一时难以破解。似乎是某些不得了的危险档案。
+4360121,摆件·恶魔布,Trinket: Devilboo,Z,5,收藏纪念,Collectibles & Commemorative,2×1,2,1,2,1550000,775000,,,,,images/Zenkov_Collection_092.png,4360121,,奥蒙德研究站早年为训导组三位教官设计的纪念摆件。亮红的漆面上，是恶魔布教官那令人不寒而栗的微笑。
+4360122,摆件·天使布,Trinket: Angelboo,Z,5,收藏纪念,Collectibles & Commemorative,2×2,2,2,4,1050000,262500,,,,,images/Zenkov_Collection_093.png,4360122,,奥蒙德研究站早年为训导组三位教官设计的纪念摆件。温柔的天使布教官也流露出了狠辣的一面。
+4360123,摆件·胆小布,Trinket: Timidboo,Z,5,收藏纪念,Collectibles & Commemorative,2×2,2,2,4,1550000,387500,,,,,images/Zenkov_Collection_094.png,4360123,,奥蒙德研究站早年为训导组三位教官设计的纪念摆件。最胆小的教官却摆出了最霸气的姿势，哼哈！
+412011103,翠影朱​绾,Jade & Scarlet Knots,B,2,珠宝饰品,Jewelry & Accessories,1×2,1,2,2,2200,1100,,,,,images/icon_Wise_Head_Earring_01.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011104,谛听绯花,Scarlet Blossom Ears,S,4,日用服饰,Clothing & Daily Goods,2×1,2,1,2,85000,42500,,,,,images/icon_Wise_Head_AnimaEarlGear_01.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011106,悠然夏日,Leisurely Summer,S,4,日用服饰,Clothing & Daily Goods,1×1,1,1,1,85000,85000,,,,,images/icon_Wise_Head_Hat_01.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011107,翠魄漩星​,Azure Spiral,B,2,珠宝饰品,Jewelry & Accessories,1×1,1,1,1,2200,2200,,,,,images/icon_Wise_Chest_Pendant_01.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011109,柠火溯流​,Zest Against the Tide,C,1,珠宝饰品,Jewelry & Accessories,1×1,1,1,1,600,600,,,,,images/icon_Wise_Chest_Badge_02.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011110,绿焰疾锁,Emerald Flame Lock,C,1,珠宝饰品,Jewelry & Accessories,1×1,1,1,1,500,500,,,,,images/icon_Wise_Head_Earring_02.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011111,卫非靓影,Waifei Wonder Shades,B,2,日用服饰,Clothing & Daily Goods,1×1,1,1,1,1650,1650,,,,,images/icon_Wise_Head_Glass_02.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011112,玄猫夜狩,Black Cat's Night Hunt,B,2,日用服饰,Clothing & Daily Goods,1×1,1,1,1,1950,1950,,,,,images/icon_Wise_Head_AnimaEarlGear_02.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011113,沉浪击空,Sunken Waves,C,1,珠宝饰品,Jewelry & Accessories,2×1,2,1,2,600,300,,,,,images/icon_Wise_Chest_Badge_03.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011114,鹤印山河​,Mountain Crane Seal,A,3,珠宝饰品,Jewelry & Accessories,1×1,1,1,1,33000,33000,,,,,images/icon_Wise_Chest_Pendant_02.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011115,金羽聆风,Golden Wings Breeze,S,4,珠宝饰品,Jewelry & Accessories,1×2,1,2,2,135000,67500,,,,,images/icon_Wise_Head_Earring_03.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011116,归航霜舵,Homebound Frosthelm,B,2,日用服饰,Clothing & Daily Goods,2×1,2,1,2,2250,1125,,,,,images/icon_Wise_Head_Hat_02.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011117,阳辉镇煞符珮,Blazing Charm of Evil Suppression,A,3,珠宝饰品,Jewelry & Accessories,1×2,1,2,2,33000,16500,,,,,images/icon_Wise_Chest_Badge_04.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011118,墨曜绯焱​,Resplendent Sunglasses,B,2,日用服饰,Clothing & Daily Goods,1×2,1,2,2,1950,975,,,,,images/icon_Wise_Head_Glass_03.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011119,汪想天使,Angels of Doglusion,A,3,日用服饰,Clothing & Daily Goods,2×1,2,1,2,25000,12500,,,,,images/icon_Wise_Head_Headgear_02.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011120,雪映丹宸,Scarlet Snowglow,S,4,日用服饰,Clothing & Daily Goods,1×2,1,2,2,120000,60000,,,,,images/icon_Wise_Head_Hat_03.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011122,赤焰宁光,Emberfire Serenity,S,4,珠宝饰品,Jewelry & Accessories,1×1,1,1,1,135000,135000,,,,,images/icon_Wise_Head_Earring_04.png,,哲款,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011123,鸳鸯小锅,Split-Broth Mini Hot Pot,A,3,珠宝饰品,Jewelry & Accessories,2×2,2,2,4,27500,6875,,,,,images/icon_Wise_Chest_Badge_06.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011124,菇菇有财,Shroomy Wealth,B,2,日用服饰,Clothing & Daily Goods,1×2,1,2,2,1350,675,,,,,images/icon_Wise_Head_Hat_04.png,,哲款,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011125,精瞄细算,Scrutinizing Expenses,B,2,日用服饰,Clothing & Daily Goods,2×1,2,1,2,1650,825,,,,,images/icon_Wise_Head_Glass_04.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011126,百财皆来,Prosperity Comes,S,4,珠宝饰品,Jewelry & Accessories,1×2,1,2,2,160000,80000,,,,,images/icon_Wise_Chest_Pendant_04.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011127,午德马呀,Happy Neigh Year,A,3,日用服饰,Clothing & Daily Goods,1×1,1,1,1,25000,25000,,,,,images/icon_Wise_Head_Headgear_03.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011128,梦想家的徽记,Delulu Emblem,B,2,珠宝饰品,Jewelry & Accessories,2×2,2,2,4,2650,662,,,,,images/icon_Wise_Chest_Badge_05.png,,哲款,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011129,天使之音,Angelic Voice,S,4,珠宝饰品,Jewelry & Accessories,2×1,2,1,2,180000,90000,,,,,images/icon_Wise_Chest_Pendant_03.png,,哲款,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011131,心跳节拍,Heartbeat Rhythm,C,1,珠宝饰品,Jewelry & Accessories,2×2,2,2,4,700,175,,,,,images/icon_Wise_Head_Earring_05.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011181,引鹤​归心,The Crane Calls Home,B,2,珠宝饰品,Jewelry & Accessories,2×1,2,1,2,1750,875,,,,,images/icon_Wise_Chest_Badge_Default.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011303,奥蕾莉亚之证,Badge of Aurelia,B,2,珠宝饰品,Jewelry & Accessories,2×1,2,1,2,2650,1325,,,,,images/icon_Wise_Chest_AccessoryBadge_Default.png,,哲款,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011304,慵懒定理,Theorem of Laziness,C,1,日用服饰,Clothing & Daily Goods,1×1,1,1,1,400,400,,,,,images/icon_Wise_Chest_Neckwear_Default.png,,哲款,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011306,邦邦布帮帮,Bangboo-tiful Collaboorator,Z,5,日用服饰,Clothing & Daily Goods,1×1,1,1,1,850000,850000,,,,,images/icon_Wise_Head_Headgear_05.png,,哲款,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011307,远视主义,Farsight Philosophy,B,2,日用服饰,Clothing & Daily Goods,1×1,1,1,1,1350,1350,,,,,images/icon_Wise_Head_Glass_05.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011308,胡子先生,Mr. Beard,S,4,珠宝饰品,Jewelry & Accessories,2×1,2,1,2,135000,67500,,,,,images/icon_Wise_Head_Earring_07.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011309,优雅惯性,Grace in Motion,S,4,日用服饰,Clothing & Daily Goods,2×1,2,1,2,105000,52500,,,,,images/icon_Wise_Chest_Neckwear_01.png,,哲款,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011310,胖达爵士,Sir Panda,C,1,珠宝饰品,Jewelry & Accessories,1×2,1,2,2,500,250,,,,,images/icon_Wise_Chest_AccessoryBadge_01.png,,哲款,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011312,午后三点,Afternoon at Three,A,3,珠宝饰品,Jewelry & Accessories,1×2,1,2,2,39000,19500,,,,,images/icon_Wise_Back_NeckPendant_01.png,,哲款,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011318,喵呜礼帽,Meow Top Hat,S,4,日用服饰,Clothing & Daily Goods,1×2,1,2,2,85000,42500,,,,,images/icon_Wise_Head_Headgear_07.png,,哲款,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011319,银月之饰,Silvermoon Ornament,S,4,珠宝饰品,Jewelry & Accessories,2×2,2,2,4,110000,27500,,,,,images/icon_Wise_Head_Earring_08.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011327,南瓜杰克,Pumpkin Jack,S,4,珠宝饰品,Jewelry & Accessories,1×1,1,1,1,160000,160000,,,,,images/icon_Wise_Head_Earring_10.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011328,「狗头保命」,Don't Hound Me,Z,5,日用服饰,Clothing & Daily Goods,1×1,1,1,1,1150000,1150000,,,,,images/icon_Wise_Head_Headgear_09.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412011346,放马过来,The Time is Neigh,A,3,日用服饰,Clothing & Daily Goods,2×1,2,1,2,29000,14500,,,,,images/icon_Wise_Head_Headgear_11.png,,,绳匠配饰，可在哲的部分绳匠时装中穿戴。
+412021101,糯团栖羽,Mochi Bird Perch,S,4,日用服饰,Clothing & Daily Goods,1×2,1,2,2,105000,52500,,,,,images/icon_Belle_Head_Headgear_01.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021102,丹砂衔翎,Scarlet Crane Emblem,C,1,珠宝饰品,Jewelry & Accessories,1×1,1,1,1,700,700,,,,,images/icon_Belle_Chest_Badge_01.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021103,翠璎聆风,Jade Tassel Earrings,S,4,珠宝饰品,Jewelry & Accessories,2×2,2,2,4,180000,45000,,,,,images/icon_Belle_Head_Earring_01.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021104,青华聆露,Emerald Fluffy Ears,A,3,日用服饰,Clothing & Daily Goods,1×2,1,2,2,20500,10250,,,,,images/icon_Belle_Head_AnimaEarlGear_01.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021105,浮光巧镜,Luminous Spectacles,C,1,日用服饰,Clothing & Daily Goods,1×1,1,1,1,300,300,,,,,images/icon_Belle_Head_Glass_01.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021106,碧波漫舞​,Rippling Cerulean,A,3,日用服饰,Clothing & Daily Goods,1×1,1,1,1,29000,29000,,,,,images/icon_Belle_Head_Hat_01.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021107,轻浪衔珠,Seapearl Waves,S,4,珠宝饰品,Jewelry & Accessories,2×1,2,1,2,160000,80000,,,,,images/icon_Belle_Chest_Pendant_01.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021109,青柑跃动,Zest in Motion,C,1,珠宝饰品,Jewelry & Accessories,2×2,2,2,4,600,150,,,,,images/icon_Belle_Chest_Badge_02.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021110,借日映花​,Sunlit Blossom,C,1,珠宝饰品,Jewelry & Accessories,1×2,1,2,2,700,350,,,,,images/icon_Belle_Head_Earring_02.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021111,靓爆镜​,Spectacular Spectacles,A,3,日用服饰,Clothing & Daily Goods,2×2,2,2,4,25000,6250,,,,,images/icon_Belle_Head_Glass_02.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021112,雪绒聆月,Snowvelvet Moon,C,1,日用服饰,Clothing & Daily Goods,1×2,1,2,2,400,200,,,,,images/icon_Belle_Head_AnimaEarlGear_02.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021113,潮生玦佩​,Tides of Jade,S,4,珠宝饰品,Jewelry & Accessories,1×1,1,1,1,110000,110000,,,,,images/icon_Belle_Chest_Badge_03.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021114,双鲤鎏誓​​,Gilded Twin Carps,A,3,珠宝饰品,Jewelry & Accessories,2×1,2,1,2,33000,16500,,,,,images/icon_Belle_Chest_Pendant_02.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021115,璇玑吞霄​,Cloud-Devouring Polaris,S,4,珠宝饰品,Jewelry & Accessories,1×1,1,1,1,180000,180000,,,,,images/icon_Belle_Head_Earring_03.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021116,沧溟侨珠​,Deepsea Pearl,C,1,日用服饰,Clothing & Daily Goods,2×1,2,1,2,500,250,,,,,images/icon_Belle_Head_Hat_02.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021117,玄冥镇魂符珮,Evernight Charm of Soul Suppression,A,3,珠宝饰品,Jewelry & Accessories,1×1,1,1,1,39000,39000,,,,,images/icon_Belle_Chest_Badge_04.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021118,灼目携云,Scorching Cloudgaze,C,1,日用服饰,Clothing & Daily Goods,2×1,2,1,2,400,200,,,,,images/icon_Belle_Head_Glass_03.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021120,云栖瑞霭,Cloud-Perched Auspice,S,4,日用服饰,Clothing & Daily Goods,1×1,1,1,1,105000,105000,,,,,images/icon_Belle_Head_Hat_03.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021122,赤焰宁光,Emberfire Serenity,A,3,珠宝饰品,Jewelry & Accessories,2×1,2,1,2,39000,19500,,,,,images/icon_Belle_Head_Earring_04.png,,铃款,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021123,九格辣锅,Nine-Grid Spicy Hot Pot,A,3,珠宝饰品,Jewelry & Accessories,1×1,1,1,1,27500,27500,,,,,images/icon_Belle_Chest_Badge_06.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021124,菇菇有财,Shroomy Wealth,S,4,日用服饰,Clothing & Daily Goods,1×1,1,1,1,70000,70000,,,,,images/icon_Belle_Head_Hat_04.png,,铃款,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021125,遇钱眼开,Money Eyes,B,2,日用服饰,Clothing & Daily Goods,1×1,1,1,1,2250,2250,,,,,images/icon_Belle_Head_Glass_04.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021126,金石鸿运,Golden Prosperity,A,3,珠宝饰品,Jewelry & Accessories,1×1,1,1,1,44500,44500,,,,,images/icon_Belle_Chest_Pendant_04.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021128,梦想家的徽记,Delulu Emblem,S,4,珠宝饰品,Jewelry & Accessories,2×2,2,2,4,135000,33750,,,,,images/icon_Belle_Chest_Badge_05.png,,铃款,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021129,天使之音,Angelic Voice,A,3,珠宝饰品,Jewelry & Accessories,2×2,2,2,4,44500,11125,,,,,images/icon_Belle_Chest_Pendant_03.png,,铃款,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021130,聆听星愿,Heed the Starwish,S,4,日用服饰,Clothing & Daily Goods,2×2,2,2,4,70000,17500,,,,,images/icon_Belle_Head_AnimaEarlGear_03.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021182,玄朱锁翠,Scarlet Locked Jade,B,2,珠宝饰品,Jewelry & Accessories,1×1,1,1,1,1750,1750,,,,,images/icon_Belle_Head_Earring_Default.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021303,奥蕾莉亚之证,Badge of Aurelia,C,1,珠宝饰品,Jewelry & Accessories,2×1,2,1,2,500,250,,,,,images/icon_Belle_Chest_AccessoryBadge_Default.png,,铃款,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021304,慵懒定理,Theorem of Laziness,S,4,日用服饰,Clothing & Daily Goods,1×1,1,1,1,120000,120000,,,,,images/icon_Belle_Chest_Neckwear_Default.png,,铃款,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021306,邦邦布帮帮,Bangboo-tiful Collaboorator,S,4,日用服饰,Clothing & Daily Goods,2×1,2,1,2,70000,35000,,,,,images/icon_Belle_Head_Headgear_05.png,,铃款,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021308,熊猫绅士,Gentleman Panda,B,2,珠宝饰品,Jewelry & Accessories,1×1,1,1,1,2650,2650,,,,,images/icon_Belle_Head_Earring_07.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021309,优雅惯性,Grace in Motion,C,1,日用服饰,Clothing & Daily Goods,1×2,1,2,2,300,150,,,,,images/icon_Belle_Chest_Neckwear_01.png,,铃款,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021310,胖达爵士,Sir Panda,B,2,珠宝饰品,Jewelry & Accessories,1×2,1,2,2,1750,875,,,,,images/icon_Belle_Chest_AccessoryBadge_01.png,,铃款,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021312,午后三点,Afternoon at Three,S,4,珠宝饰品,Jewelry & Accessories,1×2,1,2,2,110000,55000,,,,,images/icon_Belle_Back_NeckPendant_01.png,,铃款,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021313,查啪喵,Chipi-Meow,A,3,日用服饰,Clothing & Daily Goods,1×2,1,2,2,33500,16750,,,,,images/icon_Belle_Head_Headgear_06.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021314,星芒十字,Starshine Cross,Z,5,日用服饰,Clothing & Daily Goods,1×2,1,2,2,850000,425000,,,,,images/icon_Belle_Head_Hat_05.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021317,魔镜墨镜,Magic Shades,C,1,日用服饰,Clothing & Daily Goods,1×1,1,1,1,500,500,,,,,images/icon_Belle_Head_Glass_06.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021318,喵呜礼帽,Meow Top Hat,Z,5,日用服饰,Clothing & Daily Goods,1×2,1,2,2,1150000,575000,,,,,images/icon_Belle_Head_Headgear_07.png,,铃款,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021319,星愿秘语,Whispered Star Wishes,Z,5,珠宝饰品,Jewelry & Accessories,2×1,2,1,2,1200000,600000,,,,,images/icon_Belle_Head_Earring_08.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021320,格纹童话,Tartan Fairytale,A,3,日用服饰,Clothing & Daily Goods,1×1,1,1,1,20500,20500,,,,,images/icon_Belle_Chest_Neckwear_02.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021324,马马莉亚,Pink Pony Gal,A,3,日用服饰,Clothing & Daily Goods,1×1,1,1,1,33500,33500,,,,,images/icon_Belle_Head_Headgear_10.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。
+412021327,茕茕夜灵,Solitary Spirit of the Night,B,2,珠宝饰品,Jewelry & Accessories,2×2,2,2,4,2200,550,,,,,images/icon_Belle_Head_Earring_10.png,,,绳匠配饰，可在铃的部分绳匠时装中穿戴。

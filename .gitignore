@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.tmp
+
+# 私密信息（API Key、本机路径）
+.env
+.llm_key
+.mcp.json
+
+# 每个人自己的运行记录（程序会自动生成）
+实测日志/
+实测截图/
+线索合集统计/未整理图片/
+线索合集统计/已整理图片/
+*.bak
+
+# 开发期间的旧文件
+catalog/_旧补丁/
+catalog/raw/
+catalog/NVIDIA Corporation/

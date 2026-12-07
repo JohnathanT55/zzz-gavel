@@ -1,0 +1,7 @@
+mss
+opencv-python
+numpy
+winsdk
+anthropic
+rapidocr_onnxruntime
+mcp>=2.3
